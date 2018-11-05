@@ -4,6 +4,6 @@ This wiki identifies how to create a local forked repo, that can be modify, push
 I'm using mostly a Windows10 PC, a Linux machine is easier - but almost the same.
 
 ***
-
+https://github.com/neilh10/ModularSensors/wiki/git-cmds-for-preparing-for-a-PR
 
 
