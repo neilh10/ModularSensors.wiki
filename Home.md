@@ -1,0 +1,9 @@
+Welcome to the forked ModularSensors wiki!
+Original repo https://github.com/EnviroDIY/ModularSensors
+This wiki identifies how to create a local forked repo, that can be modify, pushed back to this repo, readying for a PR (pull request) back to the original ModularSensors 
+I'm using mostly a Windows10 PC, a Linux machine is easier - but almost the same.
+
+***
+
+
+
