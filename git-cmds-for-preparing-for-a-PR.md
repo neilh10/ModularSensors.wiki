@@ -6,8 +6,9 @@
 
 `$ssh-add ~/.ssh/nhpinsp151210_rsa`   <may require pwd if setup>
 
-#preparing for new repos - I usually give then an identifying extra characterestic - number or rev level
-
+#preparing for new repos - I usually give then an identifying extra characteristic - number or rev level
+# Assuming already forked in your github
+ 
 `$cd git `
 
 `$mkdir envirodiy3`
@@ -16,7 +17,7 @@
 
 `$git clone git@github.com:EnviroDIY/ModularSensors.git`
 
-`$cd ModularSesnsors`
+`$cd ModularSensors`
 
 `$git checkout -b develop`
 
@@ -24,11 +25,14 @@
 
 `$git log -3`
 
-#---------------also similar to above
+<list of last submissions including magic number>
+
+***
+#Now for a local reference to compare with from MeldMerge.  Similar to above, but its a copy of your repo.
 
 $cd git
 
-mkdir envirodiynh;
+$mkdir envirodiynh
 
 $git clone git@github.com:neilh10/ModularSensors.git
 
@@ -40,20 +44,25 @@ MINGW64 ~/git/envirodiynh/ModularSensors (develop)
 
 
 ***
+# Create a working environment, in your Arduino tree, for code to be branched and compiled by your choice of tools
+
 $cd "C:\Users\neilh77\Documents\Arduino\"
 
 #first time
+
 $mkdir env03
 
 $git clone git@github.com:neilh10/ModularSensors.git
 
 $cd ModularSensors
 
-#to get here in new PowerShell
+#to get here in new Git Bash shell
 
 $cd "C:\Users\neilh77\Documents\Arduino\env03\ModularSensors"
 
-git remote -v
+$git remote -v
+
+<list of origin sources>
 
 #first time
 $git remote add upstream git@github.com:EnviroDIY/ModularSensors.git
@@ -68,24 +77,33 @@ $git merge upstream/develop
 
 $git log -3
 
+# compare in whatever way you want that the two are similar.
+
 meld  ~/git/envirodiy3/ModularSensors  ~/Documents/Arduino/env03/ModularSensors
+
+#create your work flow branches - branches are quick and low cost, always create for your own work, and when ever you want to check someone else work. Look at git cmds for merge and stash.
+
+#I use some form of unique 'XX' id as well, to be able to make variations 
 
 $git checkout -b workXX_nanolevel    
 
-<changes>
+<make your changes>
 
-$git status
+$git status   #see your changes
 
 $git add .
 
-$git commit -m "initial setup"
+$git commit -m "your comment eg blue moon on a sunday afternoon"
 
-$git push origin workXX_nanolevel
+$git push origin workXX_nanolevel  #saved back on github
 
-$git branch -u origin/workXX_nanolevel
+$git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success
 
 ***
 #submodules  eg TinyGSM 
+
+#submodules are great and a pain. Your point of view and choice. Not needed unless you have to do an update and want to PR back.  I try and have a standard source for the repo to be able to compare with about what a branch/PR has on it. Your methods maybe different. 
+
 $cd ~/git/envirodiynh
 
 $git clone git@github.com:neilh10/TinyGSM.git
