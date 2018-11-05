@@ -28,7 +28,8 @@
 <list of last submissions including magic number>
 
 ***
-#Now for a local reference to compare with from MeldMerge.  Similar to above, but its a copy of your repo.
+# Create a local repo as ref.
+#Similar to above, but its a copy of your repo. I use it as a reference in MeldMerge. 
 
 $cd git
 
@@ -77,7 +78,7 @@ $git merge upstream/develop
 
 $git log -3
 
-# compare in whatever way you want that the two are similar.
+#compare in whatever way you want that the two are similar.
 
 meld  ~/git/envirodiy3/ModularSensors  ~/Documents/Arduino/env03/ModularSensors
 
@@ -100,7 +101,7 @@ $git push origin workXX_nanolevel  #saved back on github
 $git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success
 
 ***
-#submodules  eg TinyGSM 
+# submodules  eg TinyGSM 
 
 #submodules are great and a pain. Your point of view and choice. Not needed unless you have to do an update and want to PR back.  I try and have a standard source for the repo to be able to compare with about what a branch/PR has on it. Your methods maybe different. 
 
