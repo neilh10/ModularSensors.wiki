@@ -42,6 +42,7 @@ MINGW64 ~/git/envirodiynh/ModularSensors (develop)
 ***
 $cd "C:\Users\neilh77\Documents\Arduino\"
 
+#first time
 $mkdir env03
 
 $git clone git@github.com:neilh10/ModularSensors.git
@@ -50,17 +51,21 @@ $cd ModularSensors
 
 #to get here in new PowerShell
 
-cd "C:\Users\neilh77\Documents\Arduino\env03\ModularSensors"
+$cd "C:\Users\neilh77\Documents\Arduino\env03\ModularSensors"
 
 git remote -v
 
-(first time)
+#first time
 $git remote add upstream git@github.com:EnviroDIY/ModularSensors.git
 
 $git remote -v
+
 $git fetch upstream
+
 $git checkout develop
+
 $git merge upstream/develop
+
 $git log -3
 
 meld  ~/git/envirodiy3/ModularSensors  ~/Documents/Arduino/env03/ModularSensors
@@ -113,7 +118,7 @@ $cd TinyGSM
 
 MINGW64 ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib/TinyGSM (master)
 
-$git checkout -b work_tg_nanolevel    
+$git checkout -b work_XX_nanolevel    
 
 ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib/TinyGSM (work_tg_nanolevel)
 
@@ -121,9 +126,9 @@ $git add .
 
 $git commit -m "support WiFi S6B no passwd"
 
-$git push origin work_tg_nanolevel
+$git push origin work_XX_nanolevel
 
-$git branch -u origin/work_tg_nanolevel
+$git branch -u origin/work_XX_nanolevel
 
 ***
 
@@ -139,7 +144,7 @@ cd ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib
 
 git clone git@github.com:neilh10/KellerModbus.git
 
-git checkout -b work_km_nanolevel    
+git checkout -b work_XX_nanolevel    
 
 <changes>
 
@@ -149,6 +154,6 @@ git checkout -b work_km_nanolevel
 
 `git commit -m "initial setup"`
 
-`git push origin work_km_nanolevel`
+`git push origin work_XX_nanolevel`
 
-`git branch -u origin/work_km_nanolevel`
+`git branch -u origin/work_XX_nanolevel`
