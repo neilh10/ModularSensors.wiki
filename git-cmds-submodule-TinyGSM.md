@@ -1,4 +1,5 @@
-#I create a local standard source for the repo and the working repo to compare with about what a branch/PR has on it. Your methods maybe different.
+#I create a local standard source for the repo and the working repo to compare what a branch/PR has on it.  
+Your methods maybe different.
 
 $cd ~/git/envirodiynh  
 $git clone git@github.com:neilh10/TinyGSM.git  
