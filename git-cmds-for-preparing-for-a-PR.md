@@ -1,104 +1,71 @@
 [Git meta info](https://github.com/neilh10/ModularSensors/wiki/git-meta-setup-process-refs) - 
 
 #For every new GitBash window - Enable ssh-agent - not needed for Ubuntu/Linux
+$eval $(ssh-agent -s)  
+$ssh-add ~/.ssh/<your_file>_rsa   <may require pwd if setup>  
 
-`$eval $(ssh-agent -s)`
-
-`$ssh-add ~/.ssh/<your_file>_rsa`   <may require pwd if setup>
-
-#preparing for new repos - I usually give then an identifying extra characteristic - number or rev level
-# Assuming already forked in your github
+#preparing for new repos - I usually give then an identifying extra characteristic - number or rev level  
+# Assuming already forked in your github  
  
-`$cd git `
+$cd git  
+$mkdir envirodiy3  
+$cd envirodiy3  
+$git clone git@github.com:EnviroDIY/ModularSensors.git  
+$cd ModularSensors  
+$git checkout -b develop  
+`MINGW64 ~/git/envirodiy3/ModularSensors (develop)`  
 
-`$mkdir envirodiy3`
-
-`$cd envirodiy3`
-
-`$git clone git@github.com:EnviroDIY/ModularSensors.git`
-
-`$cd ModularSensors`
-
-`$git checkout -b develop`
-
-`MINGW64 ~/git/envirodiy3/ModularSensors (develop)`
-
-`$git log -3`
-
-<list of last submissions including magic number>
+$git log -3  
+<list of last submissions including magic number>  
 
 ***
-# Create a local repo as ref.
-#Similar to above, but its a copy of your repo. I use it as a reference in MeldMerge. 
+# Create a local repo as ref.  
+#Similar to above, but its a copy of your repo. I use it as a reference in MeldMerge.  
 
-$cd git
-
-$mkdir envirodiynh
-
-$git clone git@github.com:neilh10/ModularSensors.git
-
-$ cd  ModularSensors
-
-git checkout develop
-
-MINGW64 ~/git/envirodiynh/ModularSensors (develop)
-
+$cd git  
+$mkdir envirodiynh  
+$git clone git@github.com:neilh10/ModularSensors.git  
+$ cd  ModularSensors  
+$ git checkout develop  #local repo by ensure its same as remote git@github.com:neilh10/ModularSensors.git   
+`MINGW64 ~/git/envirodiynh/ModularSensors (develop)`  
 
 ***
 # Create a working environment, in your Arduino tree, for code to be branched and compiled by your choice of tools
 
-$cd "C:\Users\neilh77\Documents\Arduino\"
+$cd "C:\Users\neilh77\Documents\Arduino\"  
+#first time  
+$mkdir env03  
+$git clone git@github.com:neilh10/ModularSensors.git  
+$cd ModularSensors  
+#to get here in new Git Bash shell  
+$cd "C:\Users\neilh77\Documents\Arduino\env03\ModularSensors"  
+$git remote -v  
+<list of origin sources>  
 
-#first time
+#first time  
+$git remote add upstream git@github.com:EnviroDIY/ModularSensors.git  
+$git remote -v  
+<list of origin sources>  
+$git fetch upstream  
+$git checkout develop  
+$git merge upstream/develop  
+$git log -3  
 
-$mkdir env03
+#compare in whatever way you want that the two are similar.  
 
-$git clone git@github.com:neilh10/ModularSensors.git
-
-$cd ModularSensors
-
-#to get here in new Git Bash shell
-
-$cd "C:\Users\neilh77\Documents\Arduino\env03\ModularSensors"
-
-$git remote -v
-
-<list of origin sources>
-
-#first time
-$git remote add upstream git@github.com:EnviroDIY/ModularSensors.git
-
-$git remote -v
-
-$git fetch upstream
-
-$git checkout develop
-
-$git merge upstream/develop
-
-$git log -3
-
-#compare in whatever way you want that the two are similar.
-
-meld  ~/git/envirodiy3/ModularSensors  ~/Documents/Arduino/env03/ModularSensors
+meld  ~/git/envirodiy3/ModularSensors  ~/Documents/Arduino/env03/ModularSensors  
 
 #create your work flow branches - branches are quick and low cost, always create for your own work, and when ever you want to check someone else work. Look at git cmds for merge and stash.
 
-#I use some form of unique 'XX' id as well, to be able to make variations 
+#I use some form of unique 'XX' id as well, to be able to make variations   
 
 $git checkout -b workXX_nanolevel    
-
-<make your changes>
-
-$git status   #see your changes
-
-$git add .
-
-$git commit -m "your comment eg blue moon on a sunday afternoon"
-
-$git push origin workXX_nanolevel  #saved back on github
-
-$git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success
+<make your changes>  
+$git status   #see your changes  
+$git add .  
+$git commit -m "your comment eg blue moon on a sunday afternoon"  
+$git push origin workXX_nanolevel  #saved back on github  
+$git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success  
 
 ***
 # submodules  eg TinyGSM 
