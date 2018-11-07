@@ -71,9 +71,9 @@ $git push origin workXX_nanolevel  #saved back on github
 $git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success  
 
 # ModularSensors\src changes
-( the way this works I'm still discovering, if I've got it wrong or there is a shorter way please let me know)  
-
 For changes to ModularSensors\src, these are not included directly in the build.  
+[working with ModularSensors src ](https://github.com/neilh10/ModularSensors/wiki/working-with-ModularSensors-src)  
+
 The platformio uses "lib_deps =" to gather the src.  
 For a standard release it looks like this  
 `lib_deps =  `  
