@@ -33,13 +33,13 @@ $ git checkout develop  #local repo by ensure its same as remote git@github.com:
 # Create a working environment
 #in your Arduino tree, for code to be branched and compiled by your choice of tools
 
-$cd "C:\Users\neilh77\Documents\Arduino\"  
+$cd "C:\Users\userName\Documents\Arduino\"  
 #first time  
 $mkdir env03  
 $git clone git@github.com:neilh10/ModularSensors.git  
 $cd ModularSensors  
 #to get here in new Git Bash shell  
-$cd "C:\Users\neilh77\Documents\Arduino\env03\ModularSensors"  
+$cd "C:\Users\userName\Documents\Arduino\env03\ModularSensors"  
 $git remote -v  
   #list of origin sources  
 
@@ -69,6 +69,36 @@ $git add .
 $git commit -m "your comment eg blue moon on a sunday afternoon"  
 $git push origin workXX_nanolevel  #saved back on github  
 $git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success  
+
+# ModularSensors\src changes
+( the way this works I'm still discovering, if I've got it wrong or there is a shorter way please let me know)  
+
+For changes to ModularSensors\src, these are not included directly in the build.  
+The platformio uses "lib_deps =" to gather the src.  
+For a standard release it looks like this  
+`lib_deps =  `  
+`    EnviroDIY_ModularSensors@=0.16.1`  
+
+This can be replaced by the source of where you want it to come from  
+`lib_deps =`   
+`    https://github.com/neilh10/ModularSensors#workXX_nanolevel`  
+
+Assuming building and working in ModularSensors\examples\logging_to_EnviroDIY,   
+the src is in ModularSensors\examples\logging_to_EnviroDIY\.piolibdeps\EnviroDIY_ModularSensors\src  
+Copy the files into ModularSensors\examples\logging_to_EnviroDIY\lib\ModularSensors\...   
+Modify, build and test them here. 
+Changes can be seen with  
+$git status    
+Then when complete, merge them into the files ModularSensors\src and submit them back to git.  
+
+# Merge changes
+With an active development, changes in github.com:EnviroDIY/ModularSensors need to be updated and merge in to github.com:neilh10/ModularSensors.
+Git is very good at this, and unless the exact same two lines are changed together it is usually very easy.  
+Git calls this a 'conflict' and requires manual merging.
+Normally the process in your own repo
+$ git pull    #see https://www.git-scm.com/docs/git-pull
+
+It can be a complex time to merge conflicts - and beyond this description here - but having the multiple repos, stages the changes and I've found allows me to compare and manage the changes to all merge together.  
 
 ***
 # Submodule
