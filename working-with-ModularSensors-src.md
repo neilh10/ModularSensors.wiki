@@ -1,4 +1,3 @@
-# ModularSensors\src changes
 ( the way this works I'm still discovering, if I've got it wrong or there is a shorter way please let me know)  
 
 For changes to ModularSensors\src, these are not included directly in the build.  
