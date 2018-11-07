@@ -9,6 +9,8 @@ For a standard release it looks like this
 This can be replaced by the source of where you want it to come from  
 `lib_deps =`   
 `    https://github.com/neilh10/ModularSensors#workXX_nanolevel`  
+or could be a specific commit, obtained from "git log -1"  
+`https://github.com/neilh10/ModularSensors#ceb7d745c6a65d66140b1db3b194fbb4480edea6`   
 
 Assuming building and working in ModularSensors\examples\logging_to_EnviroDIY,   
 the src is in ModularSensors\examples\logging_to_EnviroDIY\.piolibdeps\EnviroDIY_ModularSensors\src  
