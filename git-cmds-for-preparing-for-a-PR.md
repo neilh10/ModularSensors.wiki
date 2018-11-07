@@ -4,7 +4,7 @@
 
 `$eval $(ssh-agent -s)`
 
-`$ssh-add ~/.ssh/nhpinsp151210_rsa`   <may require pwd if setup>
+`$ssh-add ~/.ssh/<your_file>_rsa`   <may require pwd if setup>
 
 #preparing for new repos - I usually give then an identifying extra characteristic - number or rev level
 # Assuming already forked in your github
