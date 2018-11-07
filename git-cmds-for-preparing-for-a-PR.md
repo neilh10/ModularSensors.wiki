@@ -1,4 +1,4 @@
-[Git meta info](https://github.com/neilh10/ModularSensors/wiki/git-meta-setup-process-refs) - 
+Background [Git meta info](https://github.com/neilh10/ModularSensors/wiki/git-meta-setup-process-refs) - 
 
 #For every new GitBash window - Enable ssh-agent - not needed for Ubuntu/Linux
 $eval $(ssh-agent -s)  
