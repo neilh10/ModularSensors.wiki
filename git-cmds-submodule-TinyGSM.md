@@ -42,6 +42,8 @@ $ git pull
 meld-merge to compare pulled git/envirodiynh/TinyGSM
 # when verified  
 $git branch  
-* master  
-  work_tg_nanolevel  
+*master  
+ work_tg_nanolevel  
 $git branch -d work_tg_nanolevel  
+
+#Now delete whole submodule if not needed  
