@@ -69,36 +69,18 @@ $git add .
 $git commit -m "your comment eg blue moon on a sunday afternoon"  
 $git push origin workXX_nanolevel  #saved back on github  
 $git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success  
+# Visualizing Branches 
+To visualize the branches, for any repo click on 
+insights  
+network (bottom left)  
+Hover over the visbile commits to better understand.
+
 
 # ModularSensors\src changes
 For changes to ModularSensors\src, these are not included directly in the build.  
 [working with ModularSensors src ](https://github.com/neilh10/ModularSensors/wiki/working-with-ModularSensors-src)  
 
-The platformio uses "lib_deps =" to gather the src.  
-For a standard release it looks like this  
-`lib_deps =  `  
-`    EnviroDIY_ModularSensors@=0.16.1`  
-
-This can be replaced by the source of where you want it to come from  
-`lib_deps =`   
-`    https://github.com/neilh10/ModularSensors#workXX_nanolevel`  
-
-Assuming building and working in ModularSensors\examples\logging_to_EnviroDIY,   
-the src is in ModularSensors\examples\logging_to_EnviroDIY\.piolibdeps\EnviroDIY_ModularSensors\src  
-Copy the files into ModularSensors\examples\logging_to_EnviroDIY\lib\ModularSensors\...   
-Modify, build and test them here. 
-Changes can be seen with  
-$git status    
-Then when complete, merge them into the files ModularSensors\src and submit them back to git.  
-
-# Merge changes
-With an active development, changes in github.com:EnviroDIY/ModularSensors need to be updated and merge in to github.com:neilh10/ModularSensors.
-Git is very good at this, and unless the exact same two lines are changed together it is usually very easy.  
-Git calls this a 'conflict' and requires manual merging.
-Normally the process in your own repo
-$ git pull    #see https://www.git-scm.com/docs/git-pull
-
-It can be a complex time to merge conflicts - and beyond this description here - but having the multiple repos, stages the changes and I've found allows me to compare and manage the changes to all merge together.  
+ 
 
 ***
 # Submodule
