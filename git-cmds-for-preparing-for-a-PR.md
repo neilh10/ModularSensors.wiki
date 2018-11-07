@@ -2,7 +2,7 @@ Background [Git meta info](https://github.com/neilh10/ModularSensors/wiki/git-me
 
 #For every new GitBash window - Enable ssh-agent - not needed for Ubuntu/Linux
 $eval $(ssh-agent -s)  
-$ssh-add ~/.ssh/<your_file>_rsa   <may require pwd if setup>  
+$ssh-add ~/.ssh/<your_file>_rsa   #may require pwd if setup  
 
 #preparing for new repos - I usually give then an identifying extra characteristic - number or rev level  
 # Assuming already forked in your github  
@@ -16,7 +16,7 @@ $git checkout -b develop
 `MINGW64 ~/git/envirodiy3/ModularSensors (develop)`  
 
 $git log -3  
-<list of last submissions including magic number>  
+  #list of last submissions including magic number  
 
 ***
 # Create a local repo as ref.  
@@ -40,12 +40,13 @@ $cd ModularSensors
 #to get here in new Git Bash shell  
 $cd "C:\Users\neilh77\Documents\Arduino\env03\ModularSensors"  
 $git remote -v  
-<list of origin sources>  
+  #list of origin sources  
 
 #first time  
 $git remote add upstream git@github.com:EnviroDIY/ModularSensors.git  
 $git remote -v  
-<list of origin sources>  
+  list of origin sources  
+
 $git fetch upstream  
 $git checkout develop  
 $git merge upstream/develop  
@@ -60,7 +61,8 @@ meld  ~/git/envirodiy3/ModularSensors  ~/Documents/Arduino/env03/ModularSensors
 #I use some form of unique 'XX' id as well, to be able to make variations   
 
 $git checkout -b workXX_nanolevel    
-<make your changes>  
+   make your changes  
+
 $git status   #see your changes  
 $git add .  
 $git commit -m "your comment eg blue moon on a sunday afternoon"  
@@ -75,28 +77,18 @@ $git branch -u origin/workXX_nanolevel  # connected, so in future only need to d
 
 ***
 
-#similarly kellerModbus
+#similarly kellerModbus  
+$git clone git@github.com:neilh10/KellerModbus.git  
+$git remote add upstream git@github.com:EnviroDIY/KellerModbus.git  
+$git remote -v  
+$cd ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib  
 
-git clone git@github.com:neilh10/KellerModbus.git
-
-git remote add upstream git@github.com:EnviroDIY/KellerModbus.git
-
-git remote -v
-
-cd ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib
-
-git clone git@github.com:neilh10/KellerModbus.git
-
+$git clone git@github.com:neilh10/KellerModbus.git  
 git checkout -b work_XX_nanolevel    
+   changes  
 
-<changes>
-
-`git status`
-
-`git add .`
-
-`git commit -m "initial setup"`
-
-`git push origin work_XX_nanolevel`
-
-`git branch -u origin/work_XX_nanolevel`
+$git status  
+$git add .  
+$git commit -m "initial setup"  
+$git push origin work_XX_nanolevel  
+$git branch -u origin/work_XX_nanolevel  
