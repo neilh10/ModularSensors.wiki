@@ -45,5 +45,6 @@ $git branch
 *master  
  work_tg_nanolevel  
 $git branch -d work_tg_nanolevel  
+$git push origin --delete work_tg_nanolevel  #deletes remote - hey! strange syntax but sort of works  
 
 #Now delete whole submodule if not needed  
