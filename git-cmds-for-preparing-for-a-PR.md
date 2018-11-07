@@ -77,6 +77,11 @@ Hover over the visbile commits to better understand.
 
 
 # ModularSensors\src changes
+There appears to be 3 basic working 
+personal ModularSensors\examples\logging_to_EnviroDIY  
+local  
+submodule   
+
 For changes to ModularSensors\src, these are not included directly in the build.  
 [working with ModularSensors src ](https://github.com/neilh10/ModularSensors/wiki/working-with-ModularSensors-src)  
 
