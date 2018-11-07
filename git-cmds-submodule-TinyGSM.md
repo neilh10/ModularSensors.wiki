@@ -1,46 +1,48 @@
 submodules eg TinyGSM
-#submodules are great and a pain. Your point of view and choice. Not needed unless you have to do an update and want to PR back. I try and have a standard source for the repo to be able to compare with about what a branch/PR has on it. Your methods maybe different.
+# I create a local standard source for the repo and the working source to compare with about what a branch/PR has on it. Your methods maybe different.
 
-$cd ~/git/envirodiynh
+$cd ~/git/envirodiynh  
+$git clone git@github.com:neilh10/TinyGSM.git  
+$cd TinyGSM  
+$git remote add upstream git@github.com:EnviroDIY/TinyGSM.git  
+$git remote -v  
+origin git@github.com:neilh10/TinyGSM.git (fetch)  
+origin git@github.com:neilh10/TinyGSM.git (push)  
+upstream git@github.com:EnviroDIY/TinyGSM.git (fetch)  
+upstream git@github.com:EnviroDIY/TinyGSM.git (push)  
 
-$git clone git@github.com:neilh10/TinyGSM.git
-
-$cd TinyGSM
-
-$git remote add upstream git@github.com:EnviroDIY/TinyGSM.git
-
-$git remote -v
-
-origin git@github.com:neilh10/TinyGSM.git (fetch)
-
-origin git@github.com:neilh10/TinyGSM.git (push)
-
-upstream git@github.com:EnviroDIY/TinyGSM.git (fetch)
-
-upstream git@github.com:EnviroDIY/TinyGSM.git (push)
-
-$git pull upstream # git@github.com:EnviroDIY/TinyGSM.git
-
-$git merge upstream/master
-
-$git push #from github.com:neilh10/TinyGSM.git
-
-$cd ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib
-
-$git clone git@github.com:neilh10/TinyGSM.git
-
-$cd TinyGSM
-
+$git pull upstream # git@github.com:EnviroDIY/TinyGSM.git  
+$git merge upstream/master  
+$git push #from github.com:neilh10/TinyGSM.git  
+$cd ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib  
+$git clone git@github.com:neilh10/TinyGSM.git  
+$cd TinyGSM  
 MINGW64 ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib/TinyGSM (master)
 
-$git checkout -b work_XX_nanolevel
-
+$git checkout -b work_XX_nanolevel  
 ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib/TinyGSM (work_tg_nanolevel)
 
-$git add .
+$git add .  
+$git commit -m "support WiFi S6B no passwd"  
+$git push origin work_XX_nanolevel  
+$git branch -u origin/work_XX_nanolevel  
 
-$git commit -m "support WiFi S6B no passwd"
+#When Accepted - update local repos  
+$cd git/envirodiynh/TinyGSM  
+$git pull upstream master  
+$ git push 
+$ git log -3  
 
-$git push origin work_XX_nanolevel
+meld-merge to compare pulled git/envirodiynh/TinyGSM    OR
+https://github.com/EnviroDIY/TinyGSM/commit/8031d3b3ce6dc283fb16bbf6a6c0792ab6023c17  
 
-$git branch -u origin/work_XX_nanolevel
+$cd ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib/TinyGSM 
+$ git checkout master
+MINGW64 ~/Documents/Arduino/env03/ModularSensors/examples/logging_to_EnviroDIY/lib/TinyGSM (master)  
+$ git pull
+meld-merge to compare pulled git/envirodiynh/TinyGSM
+# when verified  
+$git branch  
+* master  
+  work_tg_nanolevel  
+$git branch -d work_tg_nanolevel  
