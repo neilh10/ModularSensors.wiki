@@ -19,7 +19,7 @@ $git log -3
   #list of last submissions including magic number  
 
 ***
-# Create a local repo as ref.  
+# Create a local repo  
 #Similar to above, but its a copy of your repo. I use it as a reference in MeldMerge.  
 
 $cd git  
@@ -30,7 +30,8 @@ $ git checkout develop  #local repo by ensure its same as remote git@github.com:
 `MINGW64 ~/git/envirodiynh/ModularSensors (develop)`  
 
 ***
-# Create a working environment, in your Arduino tree, for code to be branched and compiled by your choice of tools
+# Create a working environment
+#in your Arduino tree, for code to be branched and compiled by your choice of tools
 
 $cd "C:\Users\neilh77\Documents\Arduino\"  
 #first time  
@@ -70,9 +71,8 @@ $git push origin workXX_nanolevel  #saved back on github
 $git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success  
 
 ***
-# submodules  eg TinyGSM 
-
-#[Submodule for TinyGSM](https://github.com/neilh10/ModularSensors/wiki/git-cmds-submodule-TinyGSM). Submodules are great and a pain. Your point of view and choice. Not needed unless you have to do an update and want to PR back.  I try and have a standard source for the repo to be able to compare with about what a branch/PR has on it. Your methods maybe different. 
+# Submodule
+[Submodule for TinyGSM](https://github.com/neilh10/ModularSensors/wiki/git-cmds-submodule-TinyGSM). Submodules are great and a pain. Your point of view and choice. Not needed unless you have to do an update and want to PR back.  I try and have a standard source for the repo to be able to compare with about what a branch/PR has on it. Your methods maybe different. 
 
 
 ***
