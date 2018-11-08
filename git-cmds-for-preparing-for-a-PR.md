@@ -53,8 +53,8 @@ or
 https://github.com/EnviroDIY/ModularSensors#develop  
 
 ***
-# Create a local repo  
-#Similar to above, but its a copy of your repo. I use it as a reference in MeldMerge.  
+# Create a local copy of your repo  
+#Similar to above, but its a copy of your repo. I use it as a reference in MeldMerge. I use it to merge changes from upstream github.com/EnviroDIY/ModularSensors to local github.com:neilh10/ModularSensors and then push them back onto the net       
 
 $cd git  
 $mkdir envirodiynh  
@@ -63,6 +63,14 @@ $ cd  ModularSensors
 $ git checkout develop  #local repo by ensure its same as remote git@github.com:neilh10/ModularSensors.git   
 `MINGW64 ~/git/envirodiynh/ModularSensors (develop)`  
 
+#first time  
+$git remote add upstream git@github.com:EnviroDIY/ModularSensors.git  
+$git remote -v  
+  list of origin sources  
+
+$git fetch upstream  
+$git checkout develop  
+$git merge upstream/develop  
 ***
 # Create a working environment
 #in your Arduino tree, for code to be branched and compiled by your choice of tools
@@ -77,14 +85,7 @@ $cd "C:\Users\userName\Documents\Arduino\env03\ModularSensors"
 $git remote -v  
   #list of origin sources  
 
-#first time  
-$git remote add upstream git@github.com:EnviroDIY/ModularSensors.git  
-$git remote -v  
-  list of origin sources  
-
-$git fetch upstream  
-$git checkout develop  
-$git merge upstream/develop  
+ 
 $git log -3  
 
 #compare in whatever way you want that the two are similar.  
@@ -112,9 +113,9 @@ Hover over the visbile commits to better understand.
 
 # ModularSensors\src changes
 For this arduino environment, there appears to be 3 basic working modes   
-personal ModularSensors\examples\logging_to_EnviroDIY  # stuff you easily modify and change, as above.
-local  ModularSensors\src  # created or collected by the good folks at enviroDIY  
-submodules  eg TinyGSM  # created by other folks as part of open sourcing - see below.  
+personal= ModularSensors\examples\logging_to_EnviroDIY  # stuff you easily modify and change, as above.  
+local=  ModularSensors\src  # created or collected by the good folks at enviroDIY  
+submodules=  eg TinyGSM  # created by other folks as part of open sourcing - see below.  
 
 For changes to ModularSensors\src, these are not included directly in the build.  
 [working with ModularSensors src ](https://github.com/neilh10/ModularSensors/wiki/working-with-ModularSensors-src)  
