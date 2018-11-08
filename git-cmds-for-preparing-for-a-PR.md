@@ -1,22 +1,56 @@
-Background [Git meta info](https://github.com/neilh10/ModularSensors/wiki/git-meta-setup-process-refs) - 
+Background [Git meta info](https://github.com/neilh10/ModularSensors/wiki/git-meta-setup-process-refs)   
 
-#For every new GitBash window - Enable ssh-agent - not needed for Ubuntu/Linux
+To use your forked repo, it needs to cloned to a local instance (copy). You can do it in with Windows GitHub (or other tools). However if you expect to make contributions back to the original repos (github.com/EnviroDIY/ModularSensors) I've found the cmd line to be most flexible.  
+For Windows this seems to be GitBash - so make sure you have GitBash and have a secure connection with github using SSH.  
+There are other ways, and if they are easier - please drop me a note - or write it up and drop me a pointer of what is easier.  
+
+#For every new GitBash window - Enable ssh-agent - not needed for Ubuntu/Linux   
+
 $eval $(ssh-agent -s)  
 $ssh-add ~/.ssh/<your_file>_rsa   #may require pwd if setup  
 
-#preparing for new repos - I usually give then an identifying extra characteristic - number or rev level  
-# Assuming already forked in your github  
- 
+
+#  github : Fork ModularSensors
+Login into github   
+Go to https://github.com/EnviroDIY/ModularSensors  
+On top right - press button that says 'Fork'  and now it will create  
+https://github.com/yourName/ModularSensors  
+
+# Plan for your workflow
+Plan for your workflow with local repos - I find it useful when comparing, updating and merging back to the original  ModularSensors to create  
+clone of EnviroDIY/ModularSensors at  ~/git/envirodiy3/ModularSensors  
+clone of yourName/ModularSensors at  ~/git/envirodiynh/ModularSensors  
+working copy of ModularSensors at ~/Documents/Arduino/env03/ModularSensors  
+  
+I usually give then an identifying extra characteristic - number or rev level.  
+In the above the '~' is linux represenation for the base of your account tree. 
+That is something like "C:\Users\userName".
+So when an File Explorer is brought up - it starts in C:\Users\userName.  
+Similarly when GitBash cmd window starts - its starts at ~.   
+Windows and linux use \ and / - sometimes they are interchangeable, and sometimes they aren't.  
+Bring up a GitBash cmd window and start typing -everything except the $  
 $cd git  
 $mkdir envirodiy3  
 $cd envirodiy3  
 $git clone git@github.com:EnviroDIY/ModularSensors.git  
 $cd ModularSensors  
+github.com:EnviroDIY/ModularSensors has software branch called 'develop'  
 $git checkout -b develop  
 `MINGW64 ~/git/envirodiy3/ModularSensors (develop)`  
 
-$git log -3  
-  #list of last submissions including magic number  
+This sets your code environment to github.com:EnviroDIY/ModularSensors - think of it as read-only.  
+Don't make changes here, unless you are prepared to throw them away every time a new update happens on github.com:EnviroDIY/ModularSensors.   
+Make changes on your own repo - or at the very least create a local branch, and make your changes on that. This will allow you to merge in changes.  
+$git log -1    #list of last submissions including commit "magic number"  
+commit d6dec1e184005dd2732f8d14071d98d0cd9146d4 (HEAD -> develop, origin/develop)  
+`Author: Sara  `  
+`Date:   Tue Oct 30 12:52:07 2018 -0400  `  
+`Removed extra 2-minute logging at start-up  `  
+
+In platformio.ini you can use 
+https://github.com/EnviroDIY/ModularSensors#d6dec1e184005dd2732f8d14071d98d0cd9146d4  
+or  
+https://github.com/EnviroDIY/ModularSensors#develop  
 
 ***
 # Create a local repo  
