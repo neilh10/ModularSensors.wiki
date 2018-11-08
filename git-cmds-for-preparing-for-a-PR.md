@@ -12,9 +12,9 @@ $ssh-add ~/.ssh/<your_file>_rsa   #may require pwd if setup
 
 #  github : Fork ModularSensors
 Login into github   
-Go to https://github.com/EnviroDIY/ModularSensors  
-On top right - press button that says 'Fork'  and now it will create  
-https://github.com/yourName/ModularSensors  
+Go to repo to fork eg https://github.com/EnviroDIY/ModularSensors  
+On top right - press button that says 'Fork'  and now it will create a repo in your account - wonderful magic - so for me it creates it in      
+https://github.com/neilh10/ModularSensors  
 
 # Plan for your workflow
 Plan for your workflow with local repos - I find it useful when comparing, updating and merging back to the original  ModularSensors to create  
