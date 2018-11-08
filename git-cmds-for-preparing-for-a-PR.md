@@ -35,7 +35,7 @@ $cd envirodiy3
 $git clone git@github.com:EnviroDIY/ModularSensors.git  
 $cd ModularSensors  
 github.com:EnviroDIY/ModularSensors has software branch called 'develop'  
-$git checkout -b develop  
+$git checkout develop  
 `MINGW64 ~/git/envirodiy3/ModularSensors (develop)`  
 
 This sets your code environment to github.com:EnviroDIY/ModularSensors - think of it as read-only.  
