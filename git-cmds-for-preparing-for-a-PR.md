@@ -77,10 +77,10 @@ Hover over the visbile commits to better understand.
 
 
 # ModularSensors\src changes
-There appears to be 3 basic working 
-personal ModularSensors\examples\logging_to_EnviroDIY  
-local  
-submodule   
+For this arduino environment, there appears to be 3 basic working modes   
+personal ModularSensors\examples\logging_to_EnviroDIY  # stuff you easily modify and change, as above.
+local  ModularSensors\src  # created or collected by the good folks at enviroDIY  
+submodules  eg TinyGSM  # created by other folks as part of open sourcing - see below.  
 
 For changes to ModularSensors\src, these are not included directly in the build.  
 [working with ModularSensors src ](https://github.com/neilh10/ModularSensors/wiki/working-with-ModularSensors-src)  
