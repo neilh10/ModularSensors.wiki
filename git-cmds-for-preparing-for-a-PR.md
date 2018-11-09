@@ -103,7 +103,11 @@ $git status   #see your changes
 $git add .  
 $git commit -m "your comment eg blue moon on a sunday afternoon"  
 $git push origin workXX_nanolevel  #saved back on github  
-$git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'. Do it at every small success  
+$git branch -u origin/workXX_nanolevel  # connected, so in future only need to do a 'git push'.  
+`Branch 'workXX_nanolevel' set up to track remote branch 'workXX_nanolevel' from 'origin'`   
+
+Do a 'git push' it at every small success so work is backed up.
+  
 # Visualizing Branches 
 To visualize the branches, for any repo click on 
 insights  
