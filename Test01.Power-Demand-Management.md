@@ -22,4 +22,4 @@ Enable debuging on the module, compile and load it into a test system.
 1) With a liIon battery with reasonable charge, at least above 4.1V - start the system. Verify it runs and transmits to the cloud.
 Note: the thresholds defined 
 eg
-2) With the debug let it run, and observe the LiIon batter drop through the thresholds.
+2) With the debug monitoring let it run overnight, and observe the LiIon batter drop through the thresholds.
