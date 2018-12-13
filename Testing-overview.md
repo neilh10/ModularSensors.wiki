@@ -4,4 +4,6 @@
 
 ## Do the following tests 
 * Monitor Power and check sleep current.[Test01.Power-Demand-Management](https://github.com/neilh10/ModularSensors/wiki/Test01.Power-Demand-Management)
+* Read configuration from sd card Mayfly.ini (tbd)
+* Test with Xbee S6 WiFi (focus on reliability and power savings)
 
