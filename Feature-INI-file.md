@@ -1,4 +1,4 @@
-Working definition [INI File](https://en.wikipedia.org/wiki/INI_file)   
+Working definition <a href="https://en.wikipedia.org/wiki/INI_file" target="_blank">INI File</a>   
 
 This is the Mayfly board configuration file. It defines the deployed board, in conjunction with the deployed software.   
 After reset, it is read and then configures essential functions.
