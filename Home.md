@@ -1,4 +1,7 @@
 Welcome to the forked [ModularSensors](https://github.com/EnviroDIY/ModularSensors) wiki!  
+New [Features Notes](https://github.com/neilh10/ModularSensors/wiki/Feature-notes).   
+Release Notes (tbd)   
+
 I've added extra info that would have been useful for me, and also represents my notes on practical issues   
 1. [Git Cmds](https://github.com/neilh10/ModularSensors/wiki/git-cmds-for-preparing-for-a-PR) to create a local forked repo, that can be modify, pushed back to this repo, readying for a PR (pull request) back to the original ModularSensors. I'm using mostly a Windows10 PC, a Linux machine is easier - but almost the same.  
 2.  [Black box tests](https://github.com/neilh10/ModularSensors/wiki/Testing-overview) Some tests I've been doing.
