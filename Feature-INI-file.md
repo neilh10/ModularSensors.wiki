@@ -3,7 +3,7 @@ Working definition [INI File](https://en.wikipedia.org/wiki/INI_file)
 This is the Mayfly board configuration file. It defines the deployed board, in conjunction with the deployed software.   
 After reset, it is read and then configures essential functions.
 
-Example MAYFLY.INI   
+Example MAYFLY.INI   - this can be copied and pasted into a notepad and saved with lower case "mayfly.ini"   
 [PROVIDER]   
 ; From provider, replace below as needed   
 CLOUD_ID=data.enviroDIY.com   
