@@ -1,9 +1,26 @@
 Working definition <a href="https://en.wikipedia.org/wiki/INI_file" target="_blank">INI File</a>   
 
-This is the Mayfly board configuration file. It defines the deployed board, in conjunction with the deployed software.   
-After reset, it is read and then configures essential functions.
+This is the Mayfly board configuration file. It configures the deployed board, in conjunction with the deployed software.   
+After reset, it is read and then configures essential functions.   
 
-Example MAYFLY.INI   - this can be copied and pasted into a notepad and saved with lower case "mayfly.ini"   
+The example mayfly.ini below can be copied then pasted into a notepad (windows) and then saved to lowercase "mayfly.ini".   
+I like to name a folder with the boards number - and then save the meta information and descriptions into that folder.   
+For the UUIDs, only CLOUD_ID=data.enviroDIY.com is supported. Open a local issue if you would like other UUIDs supported, or do a PR. 
+
+Example mayfly.ini  
+;For all lines, Max 80 active chars, not including after any ; 
+[COMMON]   
+LOGGER_ID = "mylog" ; Adds date"yyyy-mm-dd".csv
+LOGGING_INTERVAL_MIN=15   
+LIION_TYPE = 1 ;0=500mA 1=2AH 2=4AH   
+TIME_ZONE=-8  ; -12 to +12   
+GEOGRAPHICAL_ID="At test bench" ;remember 80 char may?   
+
+[NETWORK]   
+;apn=  ;supported but not tested.   
+WiFiId=YourNetSsid   
+;WiFiPwd=   ; or none   
+
 [PROVIDER]   
 ; From provider, replace below as needed   
 CLOUD_ID=data.enviroDIY.com   
