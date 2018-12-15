@@ -1,11 +1,11 @@
 Working definition <a href="https://en.wikipedia.org/wiki/INI_file" target="_blank">INI File</a>   
 
-This is the Mayfly board configuration file. It configures the deployed board, in conjunction with the deployed software.   
-After reset, it is read and then configures essential functions.   
+This is the Mayfly board configuration file. It configures site specific features of the deployed software.   
+After processor reset, the mayfly.ini on the sd  is read and configures the features.   
 
 The example mayfly.ini below can be copied then pasted into a notepad (windows) and then saved to lowercase "mayfly.ini".   
-I like to name a folder with the boards number - and then save the meta information and descriptions into that folder.   
-For the UUIDs, only CLOUD_ID=data.enviroDIY.com is supported. Open a local issue if you would like other UUIDs supported, or do a PR. 
+I like to name a folder with the target deployment geographical location, and construct the mayfly.ini with that locations features/configurtaion - and then save the meta information and descriptions into that folder.  
+For the UUIDs, currently only CLOUD_ID=data.enviroDIY.com is supported. Open a local issue if you would like other cloud locations UUIDs to be supported, or do a PR. 
 
 Example mayfly.ini  
 ;For all lines, Max 80 active chars, not including after any ; 
