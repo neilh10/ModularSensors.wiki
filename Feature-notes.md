@@ -1,13 +1,18 @@
 
-How to use the mayfly.ini file to customize a build
+## How to use the mayfly.ini file to customize a build - base feature added v0.17.2.a.nh
 - [COMMON]
 - Customizing battery
 - [NETWORK] 
 - [PROVIDER]
 - [UUIDs] Add UUID
-Customizing a build using ms_cfg.h
 
-How to download a mayfly image without rebuilding - tbd.
 
-On building a ModularSensors for Mayfly
-ms_cfg.h  - define the instrument profile.
+## Graceful Power Demand Management API (BMS) base featire added v0.17.2.a.nh
+A Batter Management System that provides an API for Power Demand Managment  
+
+## How to download a mayfly image without rebuilding - tbd.
+
+##  On building a ModularSensors for Mayfly - from v0.17.2.a.nh
+ms_cfg.h  - define the instrument profile.  
+
+ 
