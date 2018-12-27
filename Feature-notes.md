@@ -1,5 +1,5 @@
 
-## How to use the mayfly.ini file to customize a build - base feature added v0.17.2.a.nh
+## How to use the mayfly.ini file to customize a build - base feature added v0.17.2.b.nh
 - [COMMON]
 - Customizing battery
 - [NETWORK] 
@@ -7,7 +7,7 @@
 - [UUIDs] Add UUID
 
 
-## Graceful Power Demand Management API (BMS) base featire added v0.17.2.a.nh
+## Graceful Power Demand Management API (BMS) base featire added v0.17.2.b.nh
 A Batter Management System that provides an API for Power Demand Managment  
 
 ## How to download a mayfly image without rebuilding - tbd.
