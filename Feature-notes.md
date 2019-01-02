@@ -14,7 +14,10 @@ A Batter Management System that provides an API for Power Demand Managment
 see https://github.com/neilh10/ModularSensors/wiki/Image-download-with-out-rebuilding
 
 ##  On building a ModularSensors for a target (eg Mayfly) 
-To ensure a clean reproducible build, the development environement needs a clean build eg for v0.17.2b.nh
+To ensure a clean reproducible build, the development environment needs a clean build. See 
+https://github.com/neilh10/ModularSensors/wiki/Image-build-for-reproducible-output
+
+## Instrument profile
 ms_cfg.h  - define the instrument profile.  
 
  
