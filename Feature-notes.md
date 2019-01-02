@@ -10,9 +10,11 @@
 ## Graceful Power Demand Management API (BMS) base featire added v0.17.2b.nh
 A Batter Management System that provides an API for Power Demand Managment  
 
-## How to download a mayfly image without rebuilding - tbd.
+## How to download a target (eg mayfly) image without rebuilding
+see https://github.com/neilh10/ModularSensors/wiki/Image-download-with-out-rebuilding
 
-##  On building a ModularSensors for Mayfly - from v0.17.2b.nh
+##  On building a ModularSensors for a target (eg Mayfly) 
+To ensure a clean reproducible build, the development environement needs a clean build eg for v0.17.2b.nh
 ms_cfg.h  - define the instrument profile.  
 
  
