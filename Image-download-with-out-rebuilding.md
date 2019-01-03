@@ -16,12 +16,15 @@ and it needs avrdude.exe and avrdude.conf
 
 
 # Create prog_mayfly.bat
-I create a batch file,"prog_mayfly.bat" that is fixed to USB Port COM10 and has the following in it   
+I create a batch file,"prog_mayfly.bat" that is fixed to USB Port COM10 (you need to determine your own system, or remove it if only one USB com port)  and has the following in it  
+ 
 ---begin prog_mayfly.bat, has two lines----------------------   
 rem prog_mayfly <nam.hex>   
 c:\users\<user acc>\.platformio\packages\tool-avrdude\avrdude -v -p atmega1284p -C C:\Users\<user acc>\.platformio\packages\tool-avrdude\avrdude.conf -c arduino -b 57600 -D -P "COM10" -U flash:w:%1:i   
----end----------------------   
+---end----------------------    
+
 or if copied to another computer only need   
+
 ---begin prog_mayfly.bat, has two lines----------------------   
 rem prog_mayfly <nam.hex>   
 avrdude -v -p atmega1284p -C avrdude.conf -c arduino -b 57600 -D -P "COM10" -U flash:w:%1:i   
@@ -29,7 +32,7 @@ avrdude -v -p atmega1284p -C avrdude.conf -c arduino -b 57600 -D -P "COM10" -U f
 
 # program logger
 An example useage from a cmd prompt is   
-...user prompt..\Documents\Arduino\env03\release>**prog_mayfly.bat mayfly_v0.19.2b.nh_190102_firmware.hex**   
+...user prompt..\Documents\Arduino\env03\release>**prog_mayfly.bat mayfly_v0.17.2b.nh_190102_firmware.hex**   
 
 avrdude: Version 6.3, compiled on Sep 12 2016 at 17:24:16   
          Copyright (c) 2000-2005 Brian Dean, http://www.bdmicro.com/   
