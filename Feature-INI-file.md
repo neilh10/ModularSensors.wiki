@@ -14,7 +14,6 @@ LOGGER_ID = "mylog" ; Adds date"yyyy-mm-dd".csv
 LOGGING_INTERVAL_MIN=15   
 LIION_TYPE = 1 ;0=500mA 1=2AH 2=4AH   
 TIME_ZONE=-8  ; -12 to +12   
-GEOGRAPHICAL_ID="At test bench" ;remember 80 char may?   
 
 [NETWORK]   
 ;apn=  ;supported but not tested.   
@@ -28,7 +27,15 @@ REGISTRATION_TOKEN=12345678-f918-4527-8468-114b2f59c74c
 SAMPLING_FEATURE=  12345678-3605-42e8-8850-62f870fe17ef   
 
 [UUIDs]   
-;universally unique identifier (UUID) - needs to follow variableList[]    
+;universally unique identifier (UUID) 
+;Label_UUID=UUID  Label_UID in software, and UUID from data.enviroDIY.org
+;Label_UUID is placed in the sensors in variableList[] where the UUID is specified.
+SampleNumber_UUID=0cf94fc8-a5d2-4fbe-82f2-2a81650575a8 ; SampleNum
+Batt_UUID=2c58e64d-6b66-4d9e-b893-bfdb10b65426 ;02 BattV (EnviroDIY_Mayfly_Batt)
+Volt0_UUID=9e47e1aa-2ef6-4283-9a25-537cfd78b17b ;03 Volt0 BatV All_ExternalVoltage_Battery
+VOLT1_UUID=ebddd4d7-562d-481b-8356-d1f464fc5685 ;04 ; Volt1 Solar All_ExternalVoltage_Battery
+
+;Optionally, if "index" is specified with UUID, then it will substitute - needs to follow variableList[] declaration    
 index=12345678-ab28-46d3-8009-e1db6223cd51 ; SampleNum    
 index=12345678-b7b9-42c7-af58-3a8605ad2112 ;02 BattV (EnviroDIY_Mayfly_Batt)   
 index=12345678-1feb-4910-b6f7-65d781d8d375 ;03 Volt0 BatV All_ExternalVoltage_Battery   
@@ -39,14 +46,5 @@ index=12345678-b595-46ed-aa32-ae9aed1839c7 ;07 ; Temperature (Keller_Acculevel_T
 index=12345678-c1a9-4bd5-80b3-7cafac1f592f ;08 ; Gage height (Keller_Acculevel_gageHeight)   
 index=12345678-a588-46a6-879c-5dde0ec68bac ;09 ; Temperature (EnviroDIY_Mayfly_Temp)   
 
-[BOOT]   
-; Optional section -  future should be written to board local persistent storage eg eeprom   
-VER=1  ;Incrementing 1->65435 - 2octets   
-MAYFLY_SN="180322"  ; From hw First 10Ascii chars   
-MAYFLY_REV="v0.5ba"   ; From hw Forst 8 Ascii chars   
-;MAYFLY_INIT_ID= "mayfly.ini";Fut for EEPROM   
-; optional next section, processor/board dependent   
-WRITE=N ;FUT !Y no action, Y=Write to local persistent store 
-
 [USER]   
-; do nothing - test for INI reader   
+; do nothing - could be expanded   
