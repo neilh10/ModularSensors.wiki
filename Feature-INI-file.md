@@ -7,7 +7,7 @@ The example mayfly.ini below can be copied then pasted into a notepad (windows) 
 I like to name a folder with the target deployment geographical location, and construct the mayfly.ini with that locations features/configurtaion - and then save the meta information and descriptions into that folder.  
 For the UUIDs, currently only CLOUD_ID=data.enviroDIY.com is supported. Open a local issue if you would like other cloud locations UUIDs to be supported, or do a PR. 
 
-Example mayfly.ini  
+Example mayfly.ini  (per v0.19.3.release1a)
 ;For all lines, Max 80 active chars, not including after any ; 
 [COMMON]   
 LOGGER_ID = "mylog" ; Adds date"yyyy-mm-dd".csv
