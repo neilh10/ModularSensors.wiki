@@ -1,14 +1,15 @@
 
-#2019 Jan21 tag release1(default):  v0.17.3.release1a   
+# 2019 Jan21 tag release1(default):  v0.17.3.release1a   
 
-It looks for ms_cfg.ini on SD card for custom configuration information. See format of ms_cfg.ini   
-The [UUIDs] section now matches a "Label" and searches the list of sensors in VariableList[] for a match, and then substitutes the defned UUID. Format is:    
+It looks for ms_cfg.ini on SD card for custom configuration information. See [format of ms_cfg.ini](https://github.com/neilh10/ModularSensors/wiki/Feature-INI-file)   
+The [UUIDs] section now matches a "Label" and searches the list of sensors in VariableList[] for a match, and then substitutes the defined UUID.   
+Format is:    
 LABEL_UUID=UUID   
 eg   
 SampleNumber_UUID=0cf94fc8-a5d2-4fbe-82f2-2a8165051234   
 
-The production output is stored in ModularSensors\a\atlMayfly\src\atlMayfly.cpp - this is the only file compiled and tested. 
-The inih reading ms_cfg.ini processing is still largely done in atlMayfly.cpp: inihUnhandledFn() - though some of the section persistent storage has been simplified and moved to the relevant classes.  
+The production output is stored in ModularSensors\a\atlMayfly\src\atlMayfly.cpp - this is the only file compiled and tested in this ModularSensors fork.   
+The inih reading ms_cfg.ini processing is still largely done in atlMayfly.cpp: inihUnhandledFn() - some of the sections persistent storage has been moved to the relevant classes.  
 ms_cfg.ini has been extensively tested with Xbee S6 WiFiSsid and WiFiPwd, but not at this point with APN 
 
 The objective is for atlMayfly.cpp: inihUnhandledFn() to be moved into the classes that use the data.   
