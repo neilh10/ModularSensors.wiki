@@ -1,13 +1,13 @@
 Working definition <a href="https://en.wikipedia.org/wiki/INI_file" target="_blank">INI File</a>   
 
-This is the Mayfly board configuration file. It configures site specific features of the deployed software.   
-After processor reset, the mayfly.ini on the sd  is read and configures the features.   
+This is the ModularSensors board (mayfly or?) configuration file. It configures site specific features of the deployed software.   
+After processor reset, the ms_cfg.ini on the sd  is read and configures the features.   
 
-The example mayfly.ini below can be copied then pasted into a notepad (windows) and then saved to lowercase "mayfly.ini".   
-I like to name a folder with the target deployment geographical location, and construct the mayfly.ini with that locations features/configurtaion - and then save the meta information and descriptions into that folder.  
+The example ms_cfg.ini below can be copied then pasted into a notepad (windows) and then saved to lowercase "ms_cfg.ini".   
+I like to name a folder with the target deployment geographical location, and construct the ms_cfg.ini with that locations features/configurtaion - and then save the meta information and descriptions into that folder.  
 For the UUIDs, currently only CLOUD_ID=data.enviroDIY.com is supported. Open a local issue if you would like other cloud locations UUIDs to be supported, or do a PR. 
 
-Example mayfly.ini  (per v0.19.3.release1a)
+Example ms_cfg.ini  (per v0.19.3.release1a)
 ;For all lines, Max 80 active chars, not including after any ; 
 [COMMON]   
 LOGGER_ID = "mylog" ; Adds date"yyyy-mm-dd".csv
