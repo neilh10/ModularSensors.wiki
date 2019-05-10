@@ -3,6 +3,7 @@ New [Features Notes](https://github.com/neilh10/ModularSensors/wiki/Feature-note
 [Release Notes](https://github.com/neilh10/ModularSensors/wiki/Release-Notes)   
 
 I've added extra info that would have been useful for me, and also represents my notes on practical issues   
-1. [Release Procedure - ](https://github.com/neilh10/ModularSensors/wiki/Release-Firmware-Procedures) how to capture the .hex for all time, and download the same program for testing and scaling.
-2. [Git Cmds](https://github.com/neilh10/ModularSensors/wiki/git-cmds-for-preparing-for-a-PR) to create a local forked repo, that can be modify, pushed back to this repo, readying for a PR (pull request) back to the original ModularSensors. I'm using mostly a Windows10 PC, a Linux machine is easier - but almost the same.  
-3.  [Black box tests](https://github.com/neilh10/ModularSensors/wiki/Testing-overview) Some tests I've been doing.
+1. [Download hex](https://github.com/neilh10/ModularSensors/wiki/Release-downloads) to download an already built firmware(description).hex
+2. [Release Procedure - ](https://github.com/neilh10/ModularSensors/wiki/Release-Firmware-Procedures) how to capture the .hex for all time, and download the same program for testing and scaling.
+3. [Git Cmds](https://github.com/neilh10/ModularSensors/wiki/git-cmds-for-preparing-for-a-PR) to create a local forked repo, that can be modify, pushed back to this repo, readying for a PR (pull request) back to the original ModularSensors. I'm using mostly a Windows10 PC, a Linux machine is easier - but almost the same.  
+4.  [Black box tests](https://github.com/neilh10/ModularSensors/wiki/Testing-overview) Some tests I've been doing.
