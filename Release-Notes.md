@@ -4,7 +4,10 @@ This is a maintenance release preparing for a separate Autonomo/SAMD21+wingBoard
 This syncs with v0.17.6 which has some SAMD21 accomodations
 a\atlMayfly\src\atlMayFly.cpp is sync with examples\menu_a_la_carte\menu_a_la_carte.ino   
 
+
 Known Issues: Using Mayfly0.5b the Xbee S6 WiFi handling is causing non response initially, but starts working on 2nd pass.
+
+https://github.com/neilh10/ModularSensors/wiki/ReleaseNotes-detailv0.17.6.release1a
 
 The initial output on the consoles is   
 
