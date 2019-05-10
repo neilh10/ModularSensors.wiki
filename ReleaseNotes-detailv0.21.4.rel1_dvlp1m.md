@@ -98,3 +98,59 @@ modemSleepFxnH
 modemSleepFxnH
 ---Complete-------------------------------
 ```
+
+For Feather M4 express test:
+
+```text
+---Boot. Build date:May 10 2019 12:07:23src\atlMayfly.cpp rel1_dvlp1m
+FeatherM4 r1 Ram available:189711
+
+Good BatV=4.14
+Using ModularSensors Library version 0.21.4
+Successfully connected to SD Card with card/slave select on pin 10
+COMMON LoggerId Set: aut01a1
+COMMON Logging Interval(min): 5
+COMMON LiIon Type: 1
+COMMON Set TimeZone ; -8
+COMMON tbd GEOGRAPHICAL_ID to "LCC45a1-190328_2047"
+NETWORK WiFiId: was 'xxxx' now 'AzondeNetSsid'
+PROVIDER Setting registration token: 38486242-cd9f-42f5-ad17-79b480cf2d28
+PROVIDER Setting SamplingFeature: cb344d37-b557-400d-b999-f9b125cade29
+0:SampleNumber_UUID={b6500c40-6339-47c9-ba65-5f717550432f} match  & added.
+1:Batt_UUID={0f9c6292-3646-4ab6-8aa3-ca542d5eee49} match  & added.
+Parse ini;  ms_cfg.ini
+Error on line : 33
+Logger timezone is set to UTC -8
+RTC timezone is set to UTC
+Start Time: 2019-05-10T12:40:07-08:00 TZ=-8
+ Ram available:189711
+A modem has been tied to this logger!
+---NewReading-----------------------------
+Successfully connected to SD Card with card/slave select on pin 10
+
+ \/---- Line Saved to SD Card ----\/
+2019-05-10 12:40:11,1,4.144
+
+
+modemWakeFxn!Get IP number
+mdmIP:192.168.42.72
+
+Sending data to data.envirodiy.org
+-- Response Code --
+201
+Attempting to synchronize RTC with NIST
+This may take up to two minutes!
+Clock already within 5 seconds of time.
+modemSleepFxn!
+---Complete-------------------------------
+
+---NewReading-----------------------------
+Successfully connected to SD Card with card/slave select on pin 10
+
+ \/---- Line Saved to SD Card ----\/
+2019-05-10 12:40:32,2,4.183
+
+
+modemWakeFxn!
+Sending data to data
+```
