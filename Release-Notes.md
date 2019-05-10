@@ -1,14 +1,19 @@
 # 2019 May9 [candidate in process: tag (rel1_dvlp1m):  v0.21.4.rel1_dvlp1m]
-Provisional: This is a development branch synced with master:v0.21.4  Supports a working SAMD21 with Autonomo/SAMD21/Xbee WiFi with basic SmartSensor functionality- simple one sensor. Works with  Adafruit M4 Express and proto wired Xbee WiFi    
-Tested: ModularSensors\a\atlMayfly\src on a modified Adafruit M4 Express with RTC+SD FeatherWing   
-The Autonomo/SAMD21 was found to be poorly supported with Autonomo and required much guess work for physical pin layout.   
+Provisional: This is a development branch synced with master:v0.21.4  Supports SAMD21 and SAMD51    
+Tested SAMD21:  Autonomo/SAMD21/Xbee WiFi with basic SmartSensor functionality- simple one sensor.      
+Tested SAMD51: Adafruit M4 Express with FeatherWing RTC (PCF8522) & uSD card, and flying leads wired for Xbee WiFi.    
+Tested Project ModularSensors\a\atlMayfly\platformio.ini with ModularSensors\arduino_update    
+
+The Autonomo/SAMD21 was found to be poorly supported with Autonomo and required guess work for physical pin layout. Expect to do no further work with Autonom, the SAMD21 appears in many options with Adafruit M0 xxx and [Rocket Scream LoRa](https://www.rocketscream.com/blog/product/mini-ultra-pro-v3-with-radio/),     
 
 Known issue: With Adafruit M4 Express/SAMD51 the RTC doesn't sleep. The SAMD51 RTC registers are enhanced  over SAMD21 and the processor isn't going to sleep.   
 
-src/ms_cfg.h greatly enahcned options for different target builds   
-platformio.ini enhancements for multiple platform builds   
-Requires new SAMD51 compatible RTCsamdLooUQ   
-lib:enviroDIY_DS2321 for external RTC   
+ModularSensors\src\ms_cfg.h greatly enchained options for different target builds   
+ModularSensors\a\atlMayfly\platformio.ini enhancements for multiple platform builds   
+Requires new SAMD51 compatible libs
+ModularSensors\a\atlMayfly\libs
+RTCsamdLooUQ   
+enviroDIY_DS2321 temporarily modified for external RTC PCF8522   
 
 # 2019 Mar2 tag (release1):  v0.17.6.release1a
 This is a maintenance release preparing for a separate Autonomo/SAMD21+wingBoard RS485/SDI12 
