@@ -15,6 +15,8 @@ ModularSensors\a\atlMayfly\libs
 RTCsamdLooUQ   
 enviroDIY_DS2321 temporarily modified for external RTC PCF8522   
 
+[Sample output](https://github.com/neilh10/ModularSensors/wiki/ReleaseNotes-detailv0.21.4.rel1_dvlp1m)
+
 # 2019 Mar2 tag (release1):  v0.17.6.release1a
 This is a maintenance release preparing for a separate Autonomo/SAMD21+wingBoard RS485/SDI12 
 
