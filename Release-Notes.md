@@ -25,7 +25,7 @@ a\atlMayfly\src\atlMayFly.cpp is sync with examples\menu_a_la_carte\menu_a_la_ca
 
 Known Issues: Using Mayfly0.5b the Xbee S6 WiFi handling is causing non response initially, but starts working on 2nd pass.
 
-https://github.com/neilh10/ModularSensors/wiki/ReleaseNotes-detailv0.17.6.release1a
+[Sample output](https://github.com/neilh10/ModularSensors/wiki/ReleaseNotes-detailv0.17.6.release1a)
 
 # 2019 Jan21 tag release1(default):  v0.17.3.release1a   
 
