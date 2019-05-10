@@ -1,6 +1,6 @@
 Sample text output for a specific programmed uSD.  
 
-Some strange debug ... not investigated why ....
+on mayfly:Some strange debug ... not investigated why ....
 ```text
 
 ---Boot. Build date:May 10 2019 11:47:02src\atlMayfly.cpp rel1_dvlp1m
