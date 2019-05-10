@@ -71,15 +71,15 @@ Reading | ################################################## | 100% 0.02s
 avrdude: Device signature = 0x1e9705 (probably m1284p)
 avrdude: safemode: hfuse reads as 0
 avrdude: safemode: efuse reads as 0
-avrdude: reading input file "mayfly_v0.21.5_rel1_dvlp1m_190510.hex"
+avrdude: reading input file "mayfly_v0.21.4_rel1_dvlp1m_190510.hex"
 avrdude: writing flash (74824 bytes):
 
 Writing | ################################################## | 100% 24.01s
 
 avrdude: 74824 bytes of flash written
-avrdude: verifying flash memory against mayfly_v0.21.5_rel1_dvlp1m_190510.hex:
-avrdude: load data flash data from input file mayfly_v0.21.5_rel1_dvlp1m_190510.hex:
-avrdude: input file mayfly_v0.21.5_rel1_dvlp1m_190510.hex contains 74824 bytes
+avrdude: verifying flash memory against mayfly_v0.21.4_rel1_dvlp1m_190510.hex:
+avrdude: load data flash data from input file mayfly_v0.21.4_rel1_dvlp1m_190510.hex:
+avrdude: input file mayfly_v0.21.4_rel1_dvlp1m_190510.hex contains 74824 bytes
 avrdude: reading on-chip flash data:
 
 Reading | ################################################## | 100% 22.43s
