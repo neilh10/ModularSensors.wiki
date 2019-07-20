@@ -1,4 +1,4 @@
-Welcome to the forked [ModularSensors](https://github.com/EnviroDIY/ModularSensors) wiki!  
+Welcome to the forked [ModularSensors](https://github.com/EnviroDIY/ModularSensors/wiki) wiki! This fork adds features that I consider make deployment more reliable. ModularSensors as a whole is for technicians/scientists who need specific configurations of sensors.    
 New [Features Notes](https://github.com/neilh10/ModularSensors/wiki/Feature-notes).   
 [Release Notes](https://github.com/neilh10/ModularSensors/wiki/Release-Notes)   
 
