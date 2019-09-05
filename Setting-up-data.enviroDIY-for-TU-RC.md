@@ -1,0 +1,81 @@
+DRAFT WIP    
+
+This pages describes how to register and setup sensors on the amazing data.enviroDIY.org    
+Register account and login to landing page.    
+
+Press Register a Site
+
+Site Code - eg TU-RC-01a     
+Site Name   Remote monitoring for TU
+
+Latitude/Longitude  - click on map. If not being visible, on owners location.     
+
+Notes: very valuable context eg     
+Monitoring equipment V (24-0V), and high A and low A (0-8A),    
+Solar V (0-26V),    
+and internal LiIon Battery V (3.8-4.2V)    
+
+Tick Notify me  and set to 24hrs
+
+Register Site
+(It can be updated with the button EDIT.     
+
+Consider Order of variables created, as this is the way they are displayed, and currently is not possible to change the display order.     
+For TU-RC its a solar powered regulated voltage being supplied to a PIT Tag monitoring system.    
+
+Suggested order is RegulatedVoltage, Current Max, Current Min, SolarVoltage, LiIon Voltage, Record Num
+Scroll to bottom and click button "Manage Sensors"
+Then, for a new Sensor click "+"      
+
+Sensor Manufacturer=ALL   
+Sensor Model= External Voltage    
+Measured Variable = All_ExternalVoltage_Battery   
+Units: V   
+Sampled Medium: Equipment   
+Notes: Regulated Voltage (0-24V) [Sensor INA219]   
+Press button [Add New Sensor]   
+
+Sensor Manufacturer=ALL   
+Sensor Model= Calculated     
+Measured Variable = All_Calc_discharge  
+Units: (ignore)   
+Sampled Medium: Equipment   
+Notes: Regulator supplied max current (0-8A) [Sensor INA219]   
+Press button [Add New Sensor]   
+
+Sensor Manufacturer=ALL   
+Sensor Model= Calculated     
+Measured Variable = All_Calc_discharge  
+Units: (ignore)   
+Sampled Medium: Equipment   
+Notes: Regulator supplied min current (0-8A) [Sensor INA219]   
+Press button [Add New Sensor]   
+
+
+Sensor Manufacturer=ALL   
+Sensor Model= External Voltage    
+Measured Variable = All_ExternalVoltage_Battery   
+Units: V   
+Sampled Medium: Equipment   
+Notes: Battery/Solar Charged Voltage (0-26V)   
+Press button [Add New Sensor]   
+
+Sensor Manufacturer=EnviroDIY   
+Sensor Model= Mayfly Data Logger   
+Measured Variable = EnviroDIY_Mayfly_Batt  
+Units: V   
+Sampled Medium: Equipment   
+Notes: LiIon Voltage (3.8-4.2V)   
+Press button [Add New Sensor]   
+
+Sensor Manufacturer=EnviroDIY   
+Sensor Model= Mayfly Data Logger   
+Measured Variable = EnviroDIY_Mayfly_SanpleNum   
+Units: Count   
+Sampled Medium: Equipment   
+Notes: Record Number since last reset.   
+Press button [Add New Sensor]   
+
+
+Press button [View tokenlist] and copy to paste it into the ms_cfg.ini file.
+
