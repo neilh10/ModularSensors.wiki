@@ -77,5 +77,7 @@ Notes: Record Number since last reset.
 Press button [Add New Sensor]   
 
 
-Press button [View tokenlist] and copy to paste it into the ms_cfg.ini file.
+Press button[BACK TO SITE DETAILS]
+Press  [VIEW TOKEN UUID LIST] 
+and [COPY]. Then paste it into the ms_cfg.ini file.
 
