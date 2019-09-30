@@ -1,5 +1,5 @@
-# PoWeR MONitor SYStem remote monitoring over Cellular LTE
-
+# PwrMonSys remote monitoring/LTE
+PoWeR MONitor SYStem remote monitoring over Cellular LTE-M1.   
 This monitors the V (0-26V) and Current (0-8) of a remote system, and reports the results over cellular LTE-M1  to data.enviroDIY.org
 
 ![PwrMonSys Enclosure picture](https://github.com/neilh10/ModularSensors/blob/rel1_dvlp1m/a/tu_mon/docs/PwrSysMon_pic01a.jpg)
@@ -14,20 +14,41 @@ The 0V wire is connected to 0V /Ground side of the regulator. The PwrMonSys has 
 A separate wire is connected to the input side (battery charged by solar shield) for monitoring the power.
 
 ## Configuration
-An microSD card is required to configure the destination.
-The only cloud destination that is supported is data.enviroDIY.org
 
 The software release is here  ...tbd    
-The software is a UF2 release and is loaded into the Autonomo via a USB coonection when the Autonomo is put into boot mode.    
-The same software can be used on as many Tu_Mon_System as required, and all configuration is via uSD ms_cfg.h
+The software is a UF2 image and is loaded into the Autonomo via a USB connection when the Autonomo is put into boot mode.    
+The same software can be used on many Tu_Mon_System as required, and all configuration is via uSD ms_cfg.h
+An microSD card is required to configure the destination.
+The only cloud destination that is supported is data.enviroDIY.org
+Example "[ms_cfg.ini](https://github.com/neilh10/ModularSensors/blob/rel1_dvlp1m/a/tu_mon/docs/ms_cfg.ini)" use an editor like notepad  
+[COMMON]   
+;This section required. Max 80 active chars, not including after any ;    
+LOGGER_ID =TU-RC-01a ;Auto Site Reference    
+;Update cloud interval - per exampl 60minutes  sampling Interval_minutes * Multiplier   
+LOGGING_INTERVAL_MINUTES=1   
+LOGGING_INTERVAL_MULTIPLIER=60   
+LIION_TYPE = 1 ;0=500mA 1=2AH 2=4AH   
+TIME_ZONE=-8  ; -12 to +12 California   
+;GEOGRAPHICAL_ID="At TU-RC-01 PitTag Monitor" ;Future   
+
+[NETWORK]    
+comms_type=XbeeWiFiS6    
+apn=hologram   
+
+[PROVIDER]   
+CLOUD_ID=data.enviroDIY.com   
+
+
+
 
 ## internal View
 ![PwrMonSys internal view picture](https://github.com/neilh10/ModularSensors/blob/rel1_dvlp1m/a/tu_mon/docs/PwrSysMon_ViewInternal2.jpg)
 
 
 
-# 2019 Target release is v0.23.15.release1.xx (tbd)   
-Firmware supports monitoring of power from an INA219 and configuration of the destination sensors from SD card. The initial target is https://data.envirodiy.org/sites/TU-RC-01a/.   
+# 2019 Sept 30 (provisional)  v0.23.15.release1.xx (tbd)   
+Firmware supports monitoring of power from an INA219 and configuration of the destination sensors from SD card. 
+The initial target is https://data.envirodiy.org/sites/TU-RC-01a/.   
 data.enviroDiy has specific set of methods for defining sensors and tu_mon fits into these. Please see the Sense Notes for more description   
 Battery Voltage - Regulated Voltage (0-24V)   
 Discharge - Regulator supplied max current (0-8A)   
