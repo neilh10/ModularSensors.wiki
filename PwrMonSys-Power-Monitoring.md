@@ -21,9 +21,11 @@ To do this, the autonomo reset switch is pressed twice, then a microUSB cable is
 The same software can be used on many PwrMonSys as required, and all configuration is via uSD ms_cfg.h
 An microSD card is required to configure the destination.
 The only cloud destination that is supported is data.enviroDIY.org    
-Example "[ms_cfg.ini](https://github.com/neilh10/ModularSensors/blob/rel1_dvlp1m/a/pwr_mon/docs/ms_cfg.ini)" use an editor like notepad   
+Template "[ms_cfg.ini](https://github.com/neilh10/ModularSensors/blob/rel1_dvlp1m/a/pwr_mon/docs/ms_cfg.ini)" use an editor like notepad   
+    
+
 [COMMON]   
-;This section required. Max 80 active chars, not including after any ;    
+;This becomes logger file on microSD. Max 80 active chars, not including after any ;    
 LOGGER_ID =TU-RC-01a ;Auto Site Reference    
 ;Update cloud interval - per exampl 60minutes  sampling Interval_minutes * Multiplier   
 LOGGING_INTERVAL_MINUTES=1   
@@ -33,12 +35,12 @@ TIME_ZONE=-8  ; -12 to +12 California
 ;GEOGRAPHICAL_ID="At TU-RC-01 PitTag Monitor" ;Future   
 
 [NETWORK]    
-comms_type=XbeeWiFiS6    
-apn=hologram   
+apn=hologram ;SIM on modem   
 
 [PROVIDER]   
 CLOUD_ID=data.enviroDIY.com   
 
+ and more, see template ....    
 
 
 
