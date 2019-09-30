@@ -18,7 +18,7 @@ A separate wire is connected to the input side (battery charged by solar shield)
 [Page describing hardware.](https://github.com/neilh10/ModularSensors/wiki/PwrMonHardware)    
 The software release is here  ...tbd    
 The software is a UF2 image and is loaded into the Autonomo via a USB connection when the Autonomo is put into boot mode.    
-To do this, the autonomo reset switch is pressed twice, then a microUSB cable is plugged into Autonomo and host computer. On the host USB drive appears, and the .UF2 can be dragged and dropped to upgrade the PwrMonSys firmware. [(UF2 background)](https://github.com/neilh10/uf2-samdx1)   
+To do this, the autonomo reset switch is pressed twice, then a microUSB cable is plugged into Autonomo and host computer. On the host a USB drive "AUTONOMBOOT" appears, and the .UF2 can be dragged and dropped to upgrade the PwrMonSys firmware. [(UF2 background)](https://github.com/neilh10/uf2-samdx1)   
 The same software can be used on many PwrMonSys as required, and all configuration is via uSD ms_cfg.h
 An microSD card is required to configure the destination.
 The only cloud destination that is supported is data.enviroDIY.org    
