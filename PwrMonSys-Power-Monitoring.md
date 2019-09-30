@@ -22,7 +22,7 @@ The software is a UF2 release and is loaded into the Autonomo via a USB coonecti
 The same software can be used on as many Tu_Mon_System as required, and all configuration is via uSD ms_cfg.h
 
 ## internal View
-
+![PwrMonSys internal view picture](https://github.com/neilh10/ModularSensors/blob/rel1_dvlp1m/a/tu_mon/docs/PwrSysMon_pic01a.jpg)
 [PwrMonSys internal view picture](https://photos.app.goo.gl/BXd2EdT6zJgefETU7)
 
 
