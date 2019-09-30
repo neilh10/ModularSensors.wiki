@@ -2,7 +2,7 @@
 
 This monitors the V (0-26V) and Current (0-8) of a remote system, and reports the results over cellular LTE-M1  to data.enviroDIY.org
 
-[PwrMonSys Enclosure](https://photos.app.goo.gl/XoSg4itBAEjWWfDv7)
+[PwrMonSys Enclosure](https://photos.app.goo.gl/BXd2EdT6zJgefETU7)
 
 ## Installation
 The PwrMonSys  consists of an outdoor IP65 enclosure black 2" ABS pipe with configurable electronics and Cellular LTE modem. One cable with 6 wires connects to the power system being monitored.
