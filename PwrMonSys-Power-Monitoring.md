@@ -2,7 +2,7 @@
 
 This monitors the V (0-26V) and Current (0-8) of a remote system, and reports the results over cellular LTE-M1  to data.enviroDIY.org
 
-(tbd picture)
+[PwrMonSys Enclosure](https://photos.app.goo.gl/XoSg4itBAEjWWfDv7)
 
 ## Installation
 The PwrMonSys  consists of an outdoor IP65 enclosure black 2" ABS pipe with configurable electronics and Cellular LTE modem. One cable with 6 wires connects to the power system being monitored.
@@ -22,7 +22,8 @@ The software is a UF2 release and is loaded into the Autonomo via a USB coonecti
 The same software can be used on as many Tu_Mon_System as required, and all configuration is via uSD ms_cfg.h
 
 ## internal View
- tbd annotated picture of parts
+
+[https://photos.app.goo.gl/gPTgyukhtVgprJcU9](PwrMonSys internal view)
 
 # 2019 Target release is v0.23.15.release1.xx (tbd)   
 Firmware supports monitoring of power from an INA219 and configuration of the destination sensors from SD card. The initial target is https://data.envirodiy.org/sites/TU-RC-01a/.   
