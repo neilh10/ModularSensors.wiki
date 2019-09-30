@@ -1,4 +1,24 @@
-# 2019 May9 [candidate in process: tag (rel1_dvlp1m):  v0.21.4.rel1_dvlp1m]
+# 2019 Sept30 [candidate in process: tag (rel1_dvlp1m):  v0.23.15.rel1_dvlp1m.b]
+Provisional: This is a development branch synced with master:v0.23.15  
+
+Target: ModularSensors\a\tu_mon - Monitoring power to a PitTag systems in 2" round form factor.     
+Tested Custom Power Applied Sensor:  Feather INA219 connected to Autonomo/SAMD21/Xb3 LTE-M & XbeeWiFi & (Mayfly V0.5b+LTE card) w
+
+Target is monitoring the power remotely in an easy added configuration of a PitTag system. The enclosure is a 2" black ABS pipe, with single cable for monitoring PitTag and powering Autonomo. An internal LiIon battery is supplied to continue reporting if power is lost completely
+The Autonomo/SAMD21 is narrow footprint and can contain the Adafruit Feather INA219 in wirewrap configuration for initial useage. 
+
+ModularSensors\a\tu_mon\src\ms_cfg.h greatly enchained options for different target builds   
+ModularSensors\a\tu_mon\platformio.ini enhancements for multiple platform builds   
+Expects to connect to internet early to acquire accurate time from time.gov
+Tools: 
+Sodaq Autonomo/SAMD21 first action is to load in a boot, to allow multiple reloads ([neilh10/uf2-samdx1](https://github.com/neilh10/uf2-samdx1))
+getCurrent
+ModularSensors\tools\getcurrent - a Mayfly 0.5b tested INA219 based current monitor, for monitoring current of the target (Autonomo+LTE-M1) 
+
+# v0.23.4.realease1.b
+Synced with master,v0.23.4  -clean up among st other issues for TIINA219 that had inconsistent case between git and DOS.
+
+# 2019 May9 [ (rel1_dvlp1m):  v0.21.4.rel1_dvlp1m]
 Provisional: This is a development branch synced with master:v0.21.4  Supports SAMD21 and SAMD51    
 Tested SAMD21:  Autonomo/SAMD21/Xbee WiFi with basic SmartSensor functionality- simple one sensor.      
 Tested SAMD51: Adafruit M4 Express with FeatherWing RTC (PCF8522) & uSD card, and flying leads wired for Xbee WiFi.    
