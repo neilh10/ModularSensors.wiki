@@ -14,7 +14,8 @@ The 0V wire is connected to 0V /Ground side of the regulator. The PwrMonSys has 
 A separate wire is connected to the input side (battery charged by solar shield) for monitoring the power.   
 
 ## Configuration
-
+[Page describing How to generate a new data.EnviroDIY](https://github.com/neilh10/ModularSensors/wiki/PwrMonCfg--a-new-data.enviroDIY)    
+[Page describing hardware.](https://github.com/neilh10/ModularSensors/wiki/PwrMonHardware)    
 The software release is here  ...tbd    
 The software is a UF2 image and is loaded into the Autonomo via a USB connection when the Autonomo is put into boot mode.    
 To do this, the autonomo reset switch is pressed twice, then a microUSB cable is plugged into Autonomo and host computer. On the host USB drive appears, and the .UF2 can be dragged and dropped to upgrade the PwrMonSys firmware. [(UF2 background)](https://github.com/neilh10/uf2-samdx1)   
