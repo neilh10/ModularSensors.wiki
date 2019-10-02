@@ -1,4 +1,4 @@
-# 2019 Sept30 [candidate in process: tag (rel1_dvlp1m):  v0.23.15.rel1_dvlp1m.b]
+# 2019 Sept30 [candidate in process: tag (rel1_dvlp1m):  v0.23.15.rel1_dvlp1m.c]
 Provisional: This is a development branch synced with master:v0.23.15  
 
 Target: ModularSensors\a\tu_mon - Monitoring power to a PitTag systems in 2" round form factor.     
@@ -14,6 +14,8 @@ Tools:
 Sodaq Autonomo/SAMD21 first action is to load in a boot, to allow multiple reloads ([neilh10/uf2-samdx1](https://github.com/neilh10/uf2-samdx1))
 getCurrent
 ModularSensors\tools\getcurrent - a Mayfly 0.5b tested INA219 based current monitor, for monitoring current of the target (Autonomo+LTE-M1) 
+
+ModularSensors\a\kn_depth testing with Mayfly 0.5b fails. Something to do with attempting to transmit on the modbus serial channel.
 
 # v0.23.4.realease1.b
 Synced with master,v0.23.4  -clean up among st other issues for TIINA219 that had inconsistent case between git and DOS.
