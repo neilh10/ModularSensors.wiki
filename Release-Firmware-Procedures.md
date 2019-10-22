@@ -22,8 +22,8 @@ Then rename  rename firmware.hex to mayfly_v0.21.05.rel1_dvlp1mX.hex
 
 For ARM SAMxx its firmware.bin to  
 For boards that have a embedded USB that support USB Flashing format .uf2 use   
-py uf2conv.py -c -o firmware.uf2   firmware.bin    
-(uf2conv.py can be found in neilh10\ModularSensors\build\tools)    
+python uf2conv.py -c -o firmware.uf2   firmware.bin    
+(uf2conv.py can be found in neilh10\ModularSensors\build\tools . Python needs to be installed, supports Python3)    
 
 Then rename firmware  "board"_v0.21.05.rel1_dvlp1mX.xxx  (the extension is usually unchanged)
 
