@@ -27,3 +27,7 @@ python uf2conv.py -c -o firmware.uf2   firmware.bin
 
 Then rename firmware  "board"_v0.21.05.rel1_dvlp1mX.xxx  (the extension is usually unchanged)
 
+Good practice for a release is to tag:  
+$git tag -a v0.21.05.rel1_dvlp1mX -m "Working for Digi WiFi and LTE"     
+$git push origin v0.21.05.rel1_dvlp1mX   
+(Note for neilh10\ModularSensors this doesn't capture the full release configuration as there are many libraries. tbd: how to capture repeatable build) 
