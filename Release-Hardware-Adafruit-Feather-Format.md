@@ -15,7 +15,7 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - Accurate RTC with backup ram
 - Power Off 1uA
 - Custom boot with OTA upgrade ready   
-External Power    
+## External Powering    
 - USB 5V   
 - 6-26V Switched   
 - 3.6V  Li-SOCl2 18Ahr Replaceable Primary Battery   
