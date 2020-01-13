@@ -1,5 +1,6 @@
 A board designed for ModularSensors software with the Adafruit Feather modules - Arduino Framework software for [Feather_M4_Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51).    
 - With board dimensions 1.86" x 6.5" fits inside a 2" PVC tube for unobtrusive deployment. 2"PVC tube, IP65, can be cut to appropriate size for all equipment including antenna.    
+- an Adafruit Feather socket for the smarts - #1 is Feather_M4/SAMD51   
 - communication an Xbee socket, supporting switched 3.3V or option Vbat (3.4-4.2V LTE)   
 - 4 Analog 12Bit samd51,2*Groove4pin Vswitched; Option Accurate Vref. 1V2/0.2%; option for two 20mA resistors.   
 - 4 Analog ADS1115 16bit, 2*Groove4pin Vswitched; option for two 20mA resistors.   
