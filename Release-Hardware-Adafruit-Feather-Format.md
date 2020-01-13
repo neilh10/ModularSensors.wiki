@@ -6,7 +6,6 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - INA219 (026V with accurate Current). Screw terminals   
 - Dedicated Serial with switched/muxed power for each of 1) RS485 +12V, 2) SDI-12 (+5V), 3) One-Wire. Groove 4pin or Screw Terminal   
 - Dedicated serial debug for FTDI connector
-- USB device, with UF2 upgrade   
 - I2C Groove 4pin
 - two uncommitted Digital proc pins Groove 4pin    
 - two ext Alarm (10mA fuse protected) on Groove 4pin   
@@ -16,6 +15,6 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - Power Off 1uA
 - Custom boot with OTA upgrade ready   
 ## External Powering    
-- USB 5V   
+- USB 5V, also upgrade port with dropable UF2 image   
 - 6-26V Switched   
-- 3.6V  Li-SOCl2 18Ahr Replaceable Primary Battery   
+- 3.6V  Li-SOCl2 **18Ahr** Replaceable Primary Battery   
