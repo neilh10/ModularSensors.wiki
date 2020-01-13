@@ -21,8 +21,8 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - 3.6V  Li-SOCl2 **18Ahr** Replaceable Primary Battery   
 
 An installed device could look like this -    
-![Field deployed Arrangement - one cable](https://photos.google.com/photo/AF1QipMJpPaDVIh78yt30UjmhcDpk_k6WBkcA3_1XW4)
+![Field deployed example](https://photos.google.com/photo/AF1QipMJpPaDVIh78yt30UjmhcDpk_k6WBkcA3_1XW4)
 
 The internals in a transparent "tube" is
 
-[Carrier Board with a Feather Processor](https://photos.google.com/photo/AF1QipOzRpkwE6J92YwkbWTnIP8EztltKEatu_B25JE)
+![Carrier Board with a Feather Processor](https://photos.google.com/photo/AF1QipOzRpkwE6J92YwkbWTnIP8EztltKEatu_B25JE)
