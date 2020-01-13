@@ -3,16 +3,16 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - communication an Xbee socket, supporting switched 3.3V or option Vbat (3.4-4.2V LTE)   
 - 4 Analog 12Bit samd51,2*Groove4pin Vswitched; Option Accurate Vref. 1V2/0.2%; option for two 20mA resistors.   
 - 4 Analog ADS1115 16bit, 2*Groove4pin Vswitched; option for two 20mA resistors.   
-- INA219 (026V with accurate Current). Screw terminals   
-- Dedicated Serial with switched/muxed power for each of 1) RS485 +12V, 2) SDI-12 (+5V), 3) One-Wire. Groove 4pin or Screw Terminal   
-- Dedicated serial debug for FTDI connector
+- INA219 Current & Voltage(0-26V) Monitor. Screw terminals   
+- Dedicated Instrument Serial UART with switched/muxed power for each of 1) RS485 +12V, 2) SDI-12 (+5V), 3) One-Wire. Groove 4pin or Screw Terminal   
+- Dedicated serial debug UART with FTDI connector
 - I2C Groove 4pin
 - two uncommitted Digital proc pins Groove 4pin    
 - two ext Alarm (10mA fuse protected) on Groove 4pin   
 - microSD card external, Fast QSPI 2Mbyte internal.
 - Feather_M4 Li-Ion MCP73831 (Charge 1A)  
-- Accurate RTC with backup ram
-- Power Off 1uA
+- Accurate RTC PCF2127 with 512bytes backup ram
+- Power Off (Objective < 100uA)
 - Custom boot with OTA upgrade ready   
 ## External Powering    
 - USB 5V, also upgrade port with dropable UF2 image   
