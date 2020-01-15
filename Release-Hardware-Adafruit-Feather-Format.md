@@ -1,3 +1,4 @@
+    * * * DRAFT * * *   
 A board designed for ModularSensors software with the Adafruit Feather modules - Arduino Framework software for [Feather_M4_Express](https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51).    
 - With board dimensions 1.86" x 6.5" fits inside a 2" PVC tube for unobtrusive deployment. 2"PVC tube, IP65, can be cut to appropriate size for all equipment including antenna.    
 - an Adafruit Feather socket for the smarts - #1 is Feather_M4/SAMD51   
