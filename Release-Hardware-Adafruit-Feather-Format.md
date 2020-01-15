@@ -3,8 +3,8 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - an Adafruit Feather socket for the smarts - #1 is Feather_M4/SAMD51   
 - communication an Xbee socket, supporting switched 3.3V or option Vbat (3.4-4.2V LTE)   
 - 4 Analog 12Bit samd51,2*Groove4pin Vswitched; Option Accurate Vref. 1V2/0.2%; option for two 20mA resistors.   
-- 4 Analog ADS1115 16bit, 2*Groove4pin Vswitched; option for two 20mA resistors.   
-- INA219 Current & Voltage(0-26V) Monitor. Screw terminals   
+- 4 Analog 16bit ADS1115, 2*Groove4pin Vswitched; option for two 20mA resistors.   
+- 1 Analog Differential ADC INA219, Screw terminals; option Current & Voltage(0-26V) Monitor but can be repurposed.   
 - Dedicated Instrument Serial UART with switched/muxed power for each of 1) RS485 +12V, 2) SDI-12 (+5V), 3) One-Wire. Groove 4pin or Screw Terminal   
 - Dedicated serial debug UART with FTDI connector
 - I2C Groove 4pin
