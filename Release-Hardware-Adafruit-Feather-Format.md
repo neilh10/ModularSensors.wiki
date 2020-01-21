@@ -3,7 +3,7 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - With board dimensions 1.86" x 6.5" fits inside a 2" PVC tube for unobtrusive deployment. 2"PVC tube, IP65, can be cut to appropriate size for all equipment including antenna.    
 - an Adafruit Feather socket for the smarts - #1 is Feather_M4/SAMD51   
 - communication an Xbee socket, supporting switched 3.3V or option Vbat (3.4-4.2V LTE)   
-- 4 Analog 12Bit samd51,2*Groove4pin Vswitched; Option Accurate Vref. 1V2/0.2%; option for two 20mA resistors.   
+- 4 Analog 12Bit samd51,2*Groove4pin Vswitched; option two channels 20mA resistors, option two channels with switched accurate Vref. 1V2/0.2% for temperature or EC.   
 - 4 Analog 16bit ADS1115, 2*Groove4pin Vswitched; option for two 20mA resistors.   
 - 1 Analog Differential ADC12bit INA219, Screw terminals; option Current & Voltage(-26Vto+26V) Monitor & can be re-purposed.   
 - Dedicated Instrument Serial UART with switched/muxed power for each of 1) RS485 +12V, 2) SDI-12 (+5V), 3) One-Wire. Groove 4pin or Screw Terminal   
