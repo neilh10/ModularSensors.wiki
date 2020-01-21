@@ -28,6 +28,6 @@ An installed device could look like this -
 The base enclosure    
 ![base enclosure](images/SmartSensorEnclosureAsmall.jpg)
 
-The internals that fit in the "tube" <tbd>     
-![Carrier Board with a Feather Processor](SmartSensorBoardWithSupportsSmall.jpg)
+The internals that fit in the "tube"       
+![Carrier Board with a Feather Processor](images/SmartSensorBoardWithSupportsSmall.jpg)
 
