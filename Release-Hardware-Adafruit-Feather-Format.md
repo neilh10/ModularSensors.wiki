@@ -22,9 +22,12 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - 6-26V Switched Solar, Screw Terminal   
 - 3.6V 18Ahr "D Cell" holder; Li-SOCl2 Replaceable Primary Battery   
 
-An installed device could look like this -    
-![Field deployed example](https://photos.google.com/photo/AF1QipMJpPaDVIh78yt30UjmhcDpk_k6WBkcA3_1XW4)
+An installed device could look like this -
+![Field deployed example](images/SmartSensorEnclosureTuRcSmall.jpg)    
 
-The internals in a transparent "tube" is
+The Base enclosure    
+![base enclosure](images/SmartSensorEnclosureAsmall.jpg)
+
+The internals in a transparent "tube" <tbd>     
 
 ![Carrier Board with a Feather Processor](https://photos.google.com/photo/AF1QipOzRpkwE6J92YwkbWTnIP8EztltKEatu_B25JE)
