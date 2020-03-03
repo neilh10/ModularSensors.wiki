@@ -31,3 +31,5 @@ The base enclosure
 The internals that fit in the "tube"       
 ![Carrier Board with a Feather Processor](images/SmartSensorBoardWithSupportsSmall.jpg)
 
+The Feather M4 express benefits from a couple of modifications to two R
+![FM4e](images/FeatherM4e_annoted.png)
