@@ -14,7 +14,7 @@ With the **Feather M4 Express** and software has
 - Dedicated Instrument Serial UART with switched/muxed power for each of 1) RS485 +12V, 2) SDI-12 (+5V), 3) One-Wire. Groove 4pin or Screw Terminal   
 - Dedicated serial UART XbeeSocket Comms   
 - Dedicated serial UART debug with 6pin FTDI connector
-- 4 Analog 12Bit samd51,2*Groove4pin Vswitched; option two channels 20mA resistors, option two channels with switched accurate Vref. 1V2/0.2% for temperature or EC.   
+- 4 Analog 12Bit samd51, option two channels 20mA resistors, option two channels with switched accurate Vref. 1V2/0.2% for temperature or EC.   
 - Feather_M4 Li-Ion MCP73831 (Extended to 0.7A charging)  
 - Power Off ( Objective < 100uA with Feather M4 modification)
 - has Fast QSPI 2Mbyte internal. Can run Micropython.   
