@@ -4,7 +4,7 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - an Adafruit Feather socket for the smarts - #1 is [Feather M4 Express](https://www.adafruit.com/product/3857) ram192Kbytes  
 - communication an Xbee socket, supporting switched 3.3V or option Vbat (3.4-4.2V LTE)   
 - 4 Analog 16bit ADS1115, 2*Groove4pin Vswitched; option for two 20mA resistors.   
-- 1 Analog Differential ADC12bit INA219, Screw terminals; option Current & Voltage(-26Vto+26V) Monitor & can be re-purposed.   
+- 1 Analog Differential ADC12bit INA219, Screw terminals; option Current & Voltage(-32Vto+32V) Monitor & can be re-purposed.   
 - I2C Groove 4pin
 - two uncommitted Digital proc pins Groove 4pin    
 - two ext Alarm (10mA fuse protected) on Groove 4pin   
