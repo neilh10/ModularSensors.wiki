@@ -16,7 +16,7 @@ With the **Feather M4 Express** and software has
 - Dedicated serial UART debug with 6pin FTDI connector
 - 4 Analog 12Bit samd51,2*Groove4pin Vswitched; option two channels 20mA resistors, option two channels with switched accurate Vref. 1V2/0.2% for temperature or EC.   
 - Feather_M4 Li-Ion MCP73831 (Extended to 0.7A charging)  
-- Power Off (Objective < 100uA)
+- Power Off ( Objective < 100uA with Feather M4 modification)
 - has Fast QSPI 2Mbyte internal. Can run Micropython.   
 
 General Peripherals   
