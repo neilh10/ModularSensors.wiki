@@ -8,7 +8,7 @@ A board designed for ModularSensors software with the Adafruit Feather modules -
 - I2C Groove 4pin
 - two uncommitted Digital proc pins Groove 4pin    
 - two ext Alarm (10mA fuse protected) on Groove 4pin   
-- microSD card external, 
+- microSD card external,   
 With the **Feather M4 Express** and software has  
 - Dedicated Instrument Serial UART with switched/muxed power for each of 1) RS485 +12V, 2) SDI-12 (+5V), 3) One-Wire. Groove 4pin or Screw Terminal   
 - Dedicated serial UART XbeeSocket Comms   
