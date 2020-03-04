@@ -15,12 +15,12 @@ With the **Feather M4 Express** and software has
 - Dedicated serial UART XbeeSocket Comms   
 - Dedicated serial UART debug with 6pin FTDI connector
 - 4 Analog 12Bit samd51,2*Groove4pin Vswitched; option two channels 20mA resistors, option two channels with switched accurate Vref. 1V2/0.2% for temperature or EC.   
-- Feather_M4 Li-Ion MCP73831 (Extended to 0.7A)  
+- Feather_M4 Li-Ion MCP73831 (Extended to 0.7A charging)  
 - Power Off (Objective < 100uA)
-- has Fast QSPI 2Mbyte internal. Can run Micropython.
+- has Fast QSPI 2Mbyte internal. Can run Micropython.   
+
 General Peripherals   
 - Accurate RTC PCF2127 with 512bytes backup ram
-
 - Custom boot with OTA upgrade ready   
 - EEPROM with 128bits and unique EUI-64 (64bit ID) 
 ## External Powering    
