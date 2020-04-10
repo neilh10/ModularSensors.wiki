@@ -1,10 +1,34 @@
 
-## How to use the mayfly.ini file to customize a build - base feature added v0.17.2b.nh
-- [COMMON]
-- Customizing battery
-- [NETWORK] 
-- [PROVIDER]
-- [UUIDs] Add UUID
+## New files to ModularSensors ~ 
+
+ms_cfg.ini  - defines specific node geographical customizations. Many nodes all running the same ModualrSensors build can be customized with unique ms_cfg.ini files for each node.    
+
+
+ms_cfg.h  - manages the way the ModularSensors software is build. All constants are in one file.
+
+## How to use the ms_cfg.ini file to customize a build - base feature added v0.17.2b.nh
+A file on the microSD disk called "ms_cfg.ini" is read.  
+Read the background for this type of configuration [INI file](https://en.wikipedia.org/wiki/INI_file)  
+It uses sections for documenting, and in each section name=value.  
+The name partially describes the purpose in human text, while the value is for ModularSensors configuration.   
+After the value if ';' then the rest of the line to 80 chars is treated as a human readable comment.   
+The  ms_cfg.ini contains node specific or geographically specific customized values.  
+Typically, for scaling a number of ModularSensor nodes, a unique file for each node is created, and needs to be managed in a secure environment. These files should not, except as an example, be stored on the internet (in open githubs or any other open form).   
+[COMMON]   
+LOGGER_ID =TU-ID-Test01a ;Site Reference for tracing this file   
+LOGGING_INTERVAL_MINUTES=5   
+TIME_ZONE=-8  ; -12 to +12    
+[NETWORK]   
+;apn=hologram   
+WiFiId=<wifi name>   
+WiFiPwd=<wifi pwd> ; or none if open network   
+[PROVIDER]   
+CLOUD_ID=data.enviroDIY.com   
+REGISTRATION_TOKEN=7ff7ae1b-9274-4376-afa8-8bf5a64f9b4f ; Device registration token   
+SAMPLING_FEATURE=  42c01940-952e-4a68-9d34-f8203cd0dd18 ; Sampling feature UUID   
+[UUIDs]   
+Batt_UUID=        479f16f0-1e46-4d3e-8a80-286b7997608e ;Battery voltage (EnviroDIY_Mayfly_Batt)   
+SampleNumber_UUID=737aacd2-0259-4be1-9190-07308b9fdae4 ;Sequence number (EnviroDIY_Mayfly_SampleNum)   
 
 
 ## Graceful Power Demand Management API (BMS) base featire added v0.17.2b.nh
@@ -17,7 +41,6 @@ see https://github.com/neilh10/ModularSensors/wiki/Image-download-with-out-rebui
 To ensure a clean reproducible build, the development environment needs a clean build. See 
 https://github.com/neilh10/ModularSensors/wiki/Image-build-for-reproducible-output
 
-## Instrument profile
-ms_cfg.h  - define the instrument profile.  
+
 
  
