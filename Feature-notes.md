@@ -17,7 +17,7 @@ Typically, for scaling a number of ModularSensor nodes, a unique file for each n
 The structure of the file is :     
     
 [COMMON]   
-LOGGER_ID =TU-ID-Test01a ;Site Reference for tracing this file   
+LOGGER_ID =TU-ID-Test01a ;Site Reference and log file name   
 LOGGING_INTERVAL_MINUTES=5   
 TIME_ZONE=-8  ; -12 to +12    
 [NETWORK]   
