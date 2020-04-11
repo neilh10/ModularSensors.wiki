@@ -1,12 +1,13 @@
 
-## New files to ModularSensors ~ 
+## New Individual Node geographical configuration;  microSD ms_cfg.ini  - v0.17.2b.nh
+### New files to ModularSensors 
 
 ms_cfg.ini  - defines specific node geographical customizations. Many nodes all running the same ModualrSensors build can be customized with unique ms_cfg.ini files for each node.    
 
 
 ms_cfg.h  - manages the way the ModularSensors software is build. All constants are in one file.
 
-## How to use the ms_cfg.ini file to customize a build - base feature added v0.17.2b.nh
+### How to use the ms_cfg.ini file to customize a build - base feature added v0.17.2b.nh
 A file on the microSD disk called "ms_cfg.ini" has configuration and read at boot.  
 This type of configuration file has a long history ~ [INI files description](https://en.wikipedia.org/wiki/INI_file)  
 It uses sections for documenting, and in each section there is a **name=value**  pair.  
