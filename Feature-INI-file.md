@@ -23,17 +23,17 @@ WiFiId=YourNetSsid
 [PROVIDER]   
 ; From provider, replace below as needed   
 CLOUD_ID=data.enviroDIY.com   
-REGISTRATION_TOKEN=12345678-f918-4527-8468-114b2f59c74c   
-SAMPLING_FEATURE=  12345678-3605-42e8-8850-62f870fe17ef   
+REGISTRATION_TOKEN=12345678-f918-4527-8468-add-Your-Own   
+SAMPLING_FEATURE=  12345678-3605-42e8-8850-add-Your-Own   
 
 [UUIDs]   
 ;universally unique identifier (UUID) 
 ;Label_UUID=UUID  Label_UID in software, and UUID from data.enviroDIY.org
 ;Label_UUID is placed in the sensors in variableList[] where the UUID is specified.
-SampleNumber_UUID=0cf94fc8-a5d2-4fbe-82f2-2a81650575a8 ; SampleNum
-Batt_UUID=2c58e64d-6b66-4d9e-b893-bfdb10b65426 ;02 BattV (EnviroDIY_Mayfly_Batt)
-Volt0_UUID=9e47e1aa-2ef6-4283-9a25-537cfd78b17b ;03 Volt0 BatV All_ExternalVoltage_Battery
-VOLT1_UUID=ebddd4d7-562d-481b-8356-d1f464fc5685 ;04 ; Volt1 Solar All_ExternalVoltage_Battery
+SampleNumber_UUID=0cf94fc8-a5d2-4fbe-82f2-add-Your-Own ; SampleNum
+Batt_UUID=2c58e64d-6b66-4d9e-b893-add-Your-Own ;02 BattV (EnviroDIY_Mayfly_Batt)
+Volt0_UUID=9e47e1aa-2ef6-4283-9a25-add-Your-Own ;03 Volt0 BatV All_ExternalVoltage_Battery
+VOLT1_UUID=ebddd4d7-562d-481b-8356-add-Your-Own ;04 ; Volt1 Solar All_ExternalVoltage_Battery
 
 ;Optionally, if "index" is specified with UUID, then it will substitute - needs to follow variableList[] declaration    
 index=12345678-ab28-46d3-8009-e1db6223cd51 ; SampleNum    
