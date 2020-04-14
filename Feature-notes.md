@@ -27,8 +27,8 @@ WiFiId=<wifi name>
 WiFiPwd=<wifi pwd> ; or none if open network   
 [PROVIDER]   
 CLOUD_ID=data.enviroDIY.com   
-REGISTRATION_TOKEN=7ff7ae1b-9274-4376-afa8-8bf5a64f9b4f ; Device registration token   
-SAMPLING_FEATURE=  42c01940-952e-4a68-9d34-f8203cd0dd18 ; Sampling feature UUID   
+REGISTRATION_TOKEN=7ff7ae1b-9274-4376-afa8-get-from-MMW ; Device registration token   
+SAMPLING_FEATURE=  42c01940-952e-4a68-9d34-get-from-MMW ; Sampling feature UUID   
 [UUIDs]   
 Batt_UUID=        479f16f0-1e46-4d3e-8a80-286b7997608e ;Battery voltage (EnviroDIY_Mayfly_Batt)   
 SampleNumber_UUID=737aacd2-0259-4be1-9190-07308b9fdae4 ;Sequence number (EnviroDIY_Mayfly_SampleNum)   
