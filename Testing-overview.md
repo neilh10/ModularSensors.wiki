@@ -6,9 +6,13 @@
 ## Do the following tests 
 * Monitor Power and check sleep current.[Test01.Power-Demand-Management](https://github.com/neilh10/ModularSensors/wiki/Test01.Power-Demand-Management)
 * Read configuration from sd card Mayfly.ini (tbd)
-* Test with Xbee S6 WiFi (focus on reliability and power savings). (tbd)
+* Test with Xbee S6 WiFi (focus on reliability and power savings). 
 
 ## Stability tests 
+Configuration : this assumes a Mayfly, with microSD card, LiIon battery, solar panel (5W) and any sensors.    
+Create a traceable release for target environment, saving the .pio\build\mayfly\firmware.hex to a defined name.   
+Set realistic values for ms_cfg.ini and insert in to Mayfly.     
+
 Mount the mayfly in an outdoor enclosure with solar panel for long term testing    
 ![Outdoor Test Station internals](images/mayflyTestStation2a.jpg)
 
