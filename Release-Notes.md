@@ -12,7 +12,7 @@ The target build environment is controlled by
 Targets using ModularSensors\examples\tu_id01\platformio.ini are built for a production build referencing https://github.com/neilh10/ModularSensors (**release1**) and pulled into .pio\libdeps\mayfly\EnviroDIY_ModularSensors for building.       
 Targets using ModularSensors\a\tu_id01\platformio.ini are built for development, the source is local in ModularSensors\src and can be modified locally.    
 
-tag v0.24.5.release1_200417 -  release1 for ModularSensors\examples\tu_id01 Mayfly Digi CAT-M1 with sensors SamplenNumber, BattV, RSSI, DS2321 Temp (C), DS2321 Temp (F).
+tag v0.24.5.release1_200417 -  release1 for ModularSensors\examples\tu_id01 Mayfly Digi CAT-M1 with sensors SamplenNumber, BattV, RSSI, DS2321 Temp (C), DS2321 Temp (F).    
 tag v0.24.5.release1_200414 - default branch release1 a baseline for Mayfly ModularSensors\examples\tu_id01 -     
 
 The branch rel1_dvlp1m is wip/integrating    
