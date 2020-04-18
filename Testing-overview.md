@@ -14,7 +14,7 @@ Configuration : this assumes a Mayfly, with microSD card, LiIon battery, solar p
 Create a traceable release for target environment, saving the .pio\build\mayfly\firmware.hex to a defined name.   
 Set realistic values for ms_cfg.ini and insert in to Mayfly.     
 
-Mount the mayfly in an outdoor enclosure with solar panel for long term testing    
+Mount the mayfly in an outdoor enclosure with solar panel for outdoor unmonitored testing    
 ![Outdoor Test Station internals](images/mayflyTestStation2a.jpg)
 
 Closed container. Note a) sealed entrance locations, b) sealed and protected USB solar panel connection c) note downward drip loop for power wire
