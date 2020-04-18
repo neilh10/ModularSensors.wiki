@@ -8,3 +8,9 @@
 * Read configuration from sd card Mayfly.ini (tbd)
 * Test with Xbee S6 WiFi (focus on reliability and power savings). (tbd)
 
+## Stability tests 
+Mount the mayfly in an outdoor enclosure with solar panel for long term testing    
+![Outdoor Test Station internals](image/mayflyTestStation2a.jpg)
+
+Closed container. Note a) sealed entrance locations, b) sealed and protected USB solar panel connection c) note downward drip loop for power wire
+![Outdoor enclosure closed](image/mayflyTestStation1a.jpg)
