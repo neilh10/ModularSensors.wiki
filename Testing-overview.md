@@ -10,7 +10,7 @@
 
 ## Stability tests 
 Mount the mayfly in an outdoor enclosure with solar panel for long term testing    
-![Outdoor Test Station internals](image/mayflyTestStation2a.jpg)
+![Outdoor Test Station internals](images/mayflyTestStation2a.jpg)
 
 Closed container. Note a) sealed entrance locations, b) sealed and protected USB solar panel connection c) note downward drip loop for power wire
-![Outdoor enclosure closed](image/mayflyTestStation1a.jpg)
+![Outdoor enclosure closed](images/mayflyTestStation1a.jpg)
