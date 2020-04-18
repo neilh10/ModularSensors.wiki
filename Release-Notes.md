@@ -1,3 +1,25 @@
+# 2020 Apr [release1 rel1_tu_id01  ]
+
+This is tested with the Mayfly 0.5b with Digi CAT-M1 and Digi WiFi S6 module.      
+branch **rel1_tu_id01** is stability testing for a CTD device for TU Matt Barney. I don't have a CTD device, but should be set up per Matt Barney's target.    
+Target is ModularSensors\examples\tu_id01    
+The target build environment is controlled by    
+~   tu_id01/src/tu_id_ctd.cpp program    
+~   tu_id01/platformio.ini for reference libs.     
+~   tu_id01/src/ms_cfg.h   for types of sensors/instruments.   
+
+
+Targets using ModularSensors\examples\tu_id01\platformio.ini are built for a production build referencing https://github.com/neilh10/ModularSensors (**release1**) and pulled into .pio\libdeps\mayfly\EnviroDIY_ModularSensors for building.       
+Targets using ModularSensors\a\tu_id01\platformio.ini are built for development, the source is local in ModularSensors\src and can be modified locally.    
+
+tag v0.24.5.release1_200417 -  release1 for ModularSensors\examples\tu_id01 Mayfly Digi CAT-M1 with sensors SamplenNumber, BattV, RSSI, DS2321 Temp (C), DS2321 Temp (F).
+tag v0.24.5.release1_200414 - default branch release1 a baseline for Mayfly ModularSensors\examples\tu_id01 -     
+
+The branch rel1_dvlp1m is wip/integrating    
+a) the Keller Nanolevel/Acculevel - this requires an update for the lib AltSoftSerial to make the port pins used for serial port safe/low when sleeping ~ https://github.com/neilh10/AltSoftSerial .     
+b) the Insitu LT400 - this requires an update for lib keller   ~ https://github.com/neilh10/KellerModbus .    
+
+
 # 2019 Sept30 [candidate in process: tag (rel1_dvlp1m):  v0.23.15.rel1_dvlp1m.c]
 Provisional: This is a development branch synced with master:v0.23.15  
 
