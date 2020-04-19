@@ -6,8 +6,11 @@
 
 ## Do the following tests 
 * Monitor Power and check sleep current.[Test01.Power-Demand-Management](https://github.com/neilh10/ModularSensors/wiki/Test01.Power-Demand-Management)
-* Read configuration from sd card Mayfly.ini (tbd)
+* Read configuration from sd card Mayfly.ini 
+* Use SampleNum and Vproc to verify basic operation   
+* Read sensors enabled   
 * Test with Xbee S6 WiFi (focus on reliability and power savings). 
+* Test with Digi LTE Cat-M1     
 
 ## Stability tests 
 Configuration : this assumes a Mayfly, with microSD card, LiIon battery, and any sensors.    
