@@ -10,7 +10,11 @@
 * Test with Xbee S6 WiFi (focus on reliability and power savings). 
 
 ## Stability tests 
-Configuration : this assumes a Mayfly, with microSD card, LiIon battery, solar panel (5W) and any sensors.    
+Configuration : this assumes a Mayfly, with microSD card, LiIon battery, and any sensors.    
+micros SDHC UHS-I Card 16GB ~ partially white so can be written on.     
+The mayfly modem is Mayfly LTE adapter + CAT-M1 Digi XB3-C-A2-UT-001 + flat patch antenna SRFC011-100  4.1dbi    
+solar panel (Lixada 10W with 5V USB ) + Cable USBType A to micro USB    
+Enclosure Bud NBF-32310 + Cable pass through + sealant    
 Create a traceable release for target environment, saving the .pio\build\mayfly\firmware.hex to a defined name.   
 Set realistic values for ms_cfg.ini and insert in to Mayfly.     
 
