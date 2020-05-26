@@ -18,8 +18,8 @@ The values are programmed into the EEPROM through fields in ms_cfg.ini, and a pr
 
 This feature supports a Mayfly being deployed with no modems, and they only way of accessing the data is a field swop on the micro SD card. The retrieved SD card will have all the nodes information coded onto the micro SD card, so it can be uniquely identified when the files are copied of the SD card.     
 
-## New Individual Node geographical configuration;  microSD ms_cfg.ini  - v0.17.2b.nh
-### New files to ModularSensors 
+## Individual Node geographical configuration;  microSD ms_cfg.ini  - v0.17.2b.nh
+### New files to ModularSensors/v0.17.2b.nh
 
 ms_cfg.ini  - resides on micro SD card, and read when ModularSensors starts. Defines specific node geographical customizations. For one build image (.hex) individual builds deployed to different geographical sites can be customized by the unique ms_cfg.ini file. Customizations include any passwords, and unique provider inormation.    
 
@@ -27,14 +27,14 @@ ms_cfg.ini  - resides on micro SD card, and read when ModularSensors starts. Def
 ms_cfg.h  - part of the ModularSensors build management in individual build directory. All constants are in one file for a specific build, enabling easy change to the build, or for testing multiple builds by changing one file.
 
 ### How to use the ms_cfg.ini file to customize a build - base feature added v0.17.2b.nh
-A file on the microSD disk called "ms_cfg.ini" has configuration and read at boot.  
+A file on the microSD disk called "ms_cfg.ini" has configuration **name=value** pairs and is read after reset/boot.  
 This type of configuration file has a long history ~ [INI files description](https://en.wikipedia.org/wiki/INI_file)  
 It uses sections for documenting, and in each section there is a **name=value**  pair.  
-The **name** is descriptive and describes the purpose in human text, while the **value** is for ModularSensors configuration.   
-After the value if ';' then the rest of the line, to 80 chars, is treated as a human readable comment.   
-The  ms_cfg.ini contains node specific or geographically specific customized values.  
-Typically, for scaling a number of ModularSensor nodes, a unique file for each node is created, and needs to be managed in a secure environment. These files should not, except as an example, be stored on the internet (in open githubs or any other open form).   
-The structure of the file is :     
+The **name** is descriptive and describes the purpose, while the **value** is for ModularSensors configuration.   
+After the value ';' then the rest of the line, to 80 chars, is treated as a comment.   
+The  ms_cfg.ini contains node specific, or as deployed to a specific geographical location, geographically specific customized values.  
+Typically, for scaling a number of ModularSensor nodes, a unique file for each node is created, and is managed in a secure environment. These files should not, except as an example, be stored on the internet (in open github or any other open form).   
+The file's text fields are :     
     
 [COMMON]   
 LOGGER_ID =TU-ID-Test01a ;Site Reference and log file name   
