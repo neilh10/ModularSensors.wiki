@@ -1,22 +1,22 @@
 
 ## Mayfly Board Customization stored in EEPROM
 (branch rel1_dvlp1m) ModularSensors base 0.24.5:  Individual Mayfly board configuration can be stored in EEPROM.  
-This allows for individual boards to be customized for a Geographical Location, and individually managed. Boards can fail, lightening strikes or component failure, and when identified need to be tracked and removed from use.   
-The elements that can be stored are shown below with examples after the '=':    
+This allows for individual Mayfly's to be customized for a Geographical Location, and individually managed. The uSD can be retrieved from the Mayfly and the .csv are self identifying.  Mayfly's can fail, lightening strikes or component failure, and when identified need to be tracked and removed from use.   
+The elements that can be stored are shown below with examples after the '=' and comments in ():    
 
-LOGGER_ID=TU_RC_LCC45_18  (20chars - first part of .csv file name, with date appeneded)    
+LOGGER_ID=TU_RC_LCC45_18  (20chars - first part of .csv file name, with date appended)    
 GEOGRAPHICAL_ID="LCC45_18 PitTag Monitor. Schneddy Rd bridge upstream 2nd bend" (60chars)    
 LOGGING_INTERVAL_MINUTES=2   (16bit integer)    
 TIME_ZONE=-8  (8bit integer)    
-BATTERY_TYPE=2 (8bit integer manages different thresholds for different battery types and capacities)    
+BATTERY_TYPE=2 (8bit integer, manages different voltage thresholds for different battery types and capacities)    
 
 BOARD_NAME=Mayfly (20 chars)       
 BOARD_SN=AA0002   (20 chars)   
 BOARD_REV=0.5b    (10chars)    
 
-The values are programmed into the EEPROM through fields in ms_cfg.ini, and a programming command in the sections [COMMON] or [BOOT].
+The values are programmed into the EEPROM through fields in ms_cfg.ini, and a programming command in the sections [COMMON] or [BOOT] caused the values to be programmed into the EEPROM.   On subsequent resets, the EEPROM is read first, and then if a ms_cfg.ini is present, those name=value pairs are read and replace any vale from the EEPROM.
 
-This feature supports a Mayfly being deployed with no modems, and they only way of accessing the data is a field swop on the micro SD card. The retrieved SD card will have all the nodes information coded onto the micro SD card, so it can be uniquely identified when the files are copied of the SD card.     
+This feature supports a Mayfly being deployed with no modems, and the only way of accessing the data is a field replacement of the micro SD card. The retrieved SD card will have all the nodes information coded onto the micro SD card, so it can be uniquely identified when the files are copied off the micro SD card.     
 
 ## Individual Node geographical configuration;  microSD ms_cfg.ini  - v0.17.2b.nh
 ### New files to ModularSensors/v0.17.2b.nh
