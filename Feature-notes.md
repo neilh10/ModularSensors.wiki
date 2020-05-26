@@ -1,11 +1,30 @@
 
+## Mayfly Board Customization stored in EEPROM
+(branch rel1_dvlp1m) ModularSensors base 0.24.5:  Individual Mayfly board configuration can be stored in EEPROM.  
+This allows for individual boards to be customized for a Geographical Location, and individually managed. Boards can fail, lightening strikes or component failure, and when identified need to be tracked and removed from use.   
+The elements that can be stored are shown below with examples after the '=':    
+
+LOGGER_ID=TU_RC_LCC45_18  (20chars - first part of .csv file name, with date appeneded)    
+GEOGRAPHICAL_ID="LCC45_18 PitTag Monitor. Schneddy Rd bridge upstream 2nd bend" (60chars)    
+LOGGING_INTERVAL_MINUTES=2   (16bit integer)    
+TIME_ZONE=-8  (8bit integer)    
+BATTERY_TYPE=2 (8bit integer manages different thresholds for different battery types and capacities)    
+
+BOARD_NAME=Mayfly (20 chars)       
+BOARD_SN=AA0002   (20 chars)   
+BOARD_REV=0.5b    (10chars)    
+
+The values are programmed into the EEPROM through fields in ms_cfg.ini, and a programming command in the sections [COMMON] or [BOOT].
+
+This feature supports a Mayfly being deployed with no modems, and they only way of accessing the data is a field swop on the micro SD card. The retrieved SD card will have all the nodes information coded onto the micro SD card, so it can be uniquely identified when the files are copied of the SD card.     
+
 ## New Individual Node geographical configuration;  microSD ms_cfg.ini  - v0.17.2b.nh
 ### New files to ModularSensors 
 
-ms_cfg.ini  - defines specific node geographical customizations. Many nodes all running the same ModualrSensors build can be customized with unique ms_cfg.ini files for each node.    
+ms_cfg.ini  - resides on micro SD card, and read when ModularSensors starts. Defines specific node geographical customizations. For one build image (.hex) individual builds deployed to different geographical sites can be customized by the unique ms_cfg.ini file. Customizations include any passwords, and unique provider inormation.    
 
 
-ms_cfg.h  - manages the way the ModularSensors software is build. All constants are in one file.
+ms_cfg.h  - part of the ModularSensors build management in individual build directory. All constants are in one file for a specific build, enabling easy change to the build, or for testing multiple builds by changing one file.
 
 ### How to use the ms_cfg.ini file to customize a build - base feature added v0.17.2b.nh
 A file on the microSD disk called "ms_cfg.ini" has configuration and read at boot.  
