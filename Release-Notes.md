@@ -1,3 +1,40 @@
+# 2020 July [release1 examples\tu_xx01  ] LT500/Acculevel & EC
+**release notes WIP**    
+
+This is a Mayfly build with two .hex images, tag v0.25.0.release1_200708  
+
+ standalone Electrical Conductivity     
+ Two depth sensors, LT500/SDI-12 & Keller Acculevel/RS485 using Digi LTE modem    
+
+
+The target build environment is controlled by ms_cfg.h with two options     
+examples\tu_xx01\src\tu_xx01\src\tu_xx01.cpp   with ms_cfg.h_LT5  and ms_cfg.h_EC   
+
+**EC - Electrical Conductivity**    
+This measures a relative EC for the purposes of detecting a "Stream Disconnect"   
+The sensor is a standard two prong electrical connector.     
+Its powered off a 3.6V LiSO2 battery.   
+The boards fit into a BUD NBB-15240 (5.9x5.9x2.75in Outdoor PBT/PC)   
+The time is initialized by adding a Digi WiFi hybrid with a network present to initialize the time. An uSD card with ms_cfg.ini, and the [NETWORK] section identifying the WiFi network.
+It uses a custom EC interface board B032rev2 ~ https://oshpark.com/shared_projects/WSMDBFEB   
+Schematic ~ tbd  
+BOM ~ tbd    
+
+In normal operation, the EC is recorded every 15minutes and saved to the uSD. The data is retrieved by replacing the uSD with another one. The data file fully identifies the Mayfly and Geographical location. The EC is not expected to be calibrated and only indicates a gross change in EC.  
+
+**LT5/Acculevel**    
+This polls a LT500/SDI-12 and Acculevel/RS485. 
+The LT500 uses a custom SDI-12 interface board B033 that plugs into a groove connector.  The Mayfly needs to be configured for +5V.   
+The Acculevel uses the Mayfly  RS485 wingboard.   
+This requires a Digi XB3 LTE Modem.  Its tested with a verizon SIM. The verizon SIM is tied to the Digi Modem at configuration.   
+
+B033 PCB tbd   
+B033 Schematic tbd  
+B033 BOM tbd  
+
+
+
+
 # 2020 Apr [release1 rel1_tu_id01  ]
 
 This is tested with the Mayfly 0.5b with Digi CAT-M1 and Digi WiFi S6 module.      
