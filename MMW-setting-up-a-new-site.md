@@ -1,6 +1,7 @@
 DRAFT WIP    
 
-This pages describes how to register and setup sensors on the amazing data.enviroDIY.org    
+This pages describes how to register and setup new site and sensors of the fab https://monitormywatershed.org/  
+
 Register account and login to landing page.    
 
 Press Register a Site
