@@ -1,1 +1,0 @@
-tbd - a mayfly rev 0.5 test board is modified to remove C4, so that when using the FTDI cable doesn't causes a reset
