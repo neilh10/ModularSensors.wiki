@@ -1,6 +1,6 @@
 Welcome to the forked [ModularSensors](https://github.com/EnviroDIY/ModularSensors/wiki) wiki! This fork adds features that I consider make deployment more reliable. ModularSensors as a whole is for technicians/scientists who need specific configurations of sensors.    
-New [Features Notes](https://github.com/neilh10/ModularSensors/wiki/Feature-notes).   
-[Release Notes](https://github.com/neilh10/ModularSensors/wiki/Release-Notes)   
+New [Features Notes](https://github.com/neilh10/ModularSensors/wiki/1a-Feature-notes).   
+[Release Notes](https://github.com/neilh10/ModularSensors/wiki/2a-Release-Notes)   
 
 I've added extra info that would have been useful for me, and also represents my notes on practical issues   
 1. [Download hex](https://github.com/neilh10/ModularSensors/wiki/Release-downloads) to download an already built firmware(description).hex
