@@ -6,6 +6,6 @@ Shrink wrap for protection
 2. Solder JP2 - GND
 3. Solder JP2 - Vbat
 4. Solder wire wrap 1/4" to AA0 and cut off excess
-![MayflyEco_01a](images/MayflyEco_01a.jpg)
+![MayflyEco_01a](images/mayflyeco_01a.jpg)
 
 [images/MayflyEco_01a.jpg]  
