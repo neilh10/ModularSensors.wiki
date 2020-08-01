@@ -7,4 +7,4 @@ Shrink wrap for protection
 1. Solder wire wrap 1/4" to AA0 and cut off excess
 
 
-![Mayfly ECO 01](images/MayflyEco_01a.jpg)  
+![Mayfly ECO 01](https://github.com/neilh10/ModularSensors/wiki/images/MayflyEco_01a.jpg)  
