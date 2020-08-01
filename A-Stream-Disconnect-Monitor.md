@@ -1,0 +1,16 @@
+wip   
+
+This defines building an EC sensor, that is used for monitoring when a stream's hydro-graph reaches the disconnect stage.
+The EC sensor uses the Mayfly's analog port to measure a very crude Electrical Conductivity, and indicate when there is sharp decrease in conductivity as the dropping water level separates from the sensor plates.
+
+The powering is provided by replaceable battery, and to keep the space requirements simple a 3.6V 'D' LiSOCL2 is used. These have good constant voltage across their discharge life. (Its conceivable that three standard 'D' cells could be used. The voltage would vary from 4.8V to about 3.2V)
+
+![](/image/BudNbb15240Battery.jpg)
+
+A power cable with an inline electrolytic capacitor provides connection from D cell to Mayfly. The Mayfly resets with out extra capacitance, reducing the effective battery impedance.
+![](/image/PowerCable3V6LiSOCL2ann.jpg)
+
+The Mayfly is modified per 
+[Mayfly-ECO-01](https://github.com/neilh10/ModularSensors/wiki/Hw-Mayfly-ECO-01) 
+This enables the accurate measurement of the external replaceable battery. See [Mayfly standard battery measurement accuracy](https://www.envirodiy.org/topic/battery-measurement-accuracy/)
+
