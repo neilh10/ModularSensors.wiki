@@ -5,10 +5,10 @@ The EC sensor uses the Mayfly's analog port to measure a very crude Electrical C
 
 The powering is provided by replaceable battery, and to keep the space requirements simple a 3.6V 'D' LiSOCL2 is used. These have good constant voltage across their discharge life. (Its conceivable that three standard 'D' cells could be used. The voltage would vary from 4.8V to about 3.2V)
 
-[[Bud-NBB14240 with battery | /image/BudNbb15240Battery.jpg]]
+[[Bud-NBB14240 with battery | /images/BudNbb15240Battery.jpg]]
 
 A power cable with an inline electrolytic capacitor provides connection from D cell to Mayfly. The Mayfly resets with out extra capacitance, reducing the effective battery impedance.
-[[/image/PowerCable3V6LiSOCL2ann.jpg]]
+[[/images/PowerCable3V6LiSOCL2ann.jpg]]
 
 The Mayfly is modified per 
 [Mayfly-ECO-01](https://github.com/neilh10/ModularSensors/wiki/Hw-Mayfly-ECO-01) 
