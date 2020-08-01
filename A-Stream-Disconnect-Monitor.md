@@ -1,7 +1,9 @@
 wip   
 
-This defines building an EC sensor, that is used for monitoring when a stream's hydro-graph reaches the disconnect stage.
+This describes building a Mayfly Electrical Conductivity (EC) sensor, that is used for monitoring when a stream's hydro-graph reaches the disconnect stage.    
 The EC sensor uses the Mayfly's analog port to measure a very crude Electrical Conductivity, and indicate when there is sharp decrease in conductivity as the dropping water level separates from the sensor plates.
+
+(EC Sensor board)
 
 The powering is provided by replaceable battery, and to keep the space requirements simple a 3.6V 'D' LiSOCL2 is used. These have good constant voltage across their discharge life. (Its conceivable that three standard 'D' cells could be used. The voltage would vary from 4.8V to about 3.2V)
 
