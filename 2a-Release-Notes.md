@@ -1,4 +1,4 @@
-# 2020 Aug 12 [release1 examples\tu_xx01  ] LT500/Acculevel & EC
+# 2020 Aug [release1 examples\tu_xx01  ] LT500/Acculevel & EC
 **release notes WIP**  
 Stability release. More testing, and Reliable Data Delivery   
 https://github.com/neilh10/ms_releases   
