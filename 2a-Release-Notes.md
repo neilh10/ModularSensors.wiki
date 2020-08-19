@@ -1,6 +1,6 @@
 # 2020 Aug [release1 examples\tu_xx01  ] LT500/Acculevel & EC
 **release notes WIP**  
-Stability release. More testing, and Reliable Data Delivery   
+Stability release. More testing, and Reliable Data Delivery to MMW   
 https://github.com/neilh10/ms_releases   
 
 https://github.com/neilh10/ModularSensors/releases/tag/v0.25.0.release1_200812b    
