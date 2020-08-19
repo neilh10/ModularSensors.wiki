@@ -1,3 +1,45 @@
+## Mayfly releases 
+2020 Aug 12: Three pre-defined releases   https://github.com/neilh10/ms_releases  
+
+xxTu_EC.hex ~ A Stream Disconnect using Relative EC. Battery powered and serviced by bootnet access to microSD. Site config stored in EEPROM.
+   
+xxTu_LT5.hex ~ A Stream depth monitor using redundant Insitu LT500 and Keller Acculevel sensors, reporting in over an XBEE LTE xb3m1. All config is on the microSD ms_cfg.ini   The sensors are; water depth, water temperature, Mayfly Batter V, Ext V battery V, RSSI, sequence number.    
+xxTU_test.hex ~ As above but using XBEE WiFI S6.  
+
+an example ms_cfg.ini:    
+[COMMON]      
+LOGGER_ID =MySiteID ;Used for LogFile MySiteID date.txt 
+LOGGING_INTERVAL_MINUTES=15    
+BATTERY_TYPE=0 ;0=none Future LiIon 4.2-3.3V LiSOCL2 3.6-3.3V , 3Leclanche 4.8-3.3V    
+TIME_ZONE=-8  ; -12 to +12    
+GEOGRAPHICAL_ID="MySiteRef 80 chars"    
+
+[NETWORK]   
+;apn OR WiFixx  only one    
+;apn=VZWINTERNET    
+;apn=hologram    
+;WiFiId=Sid    
+;WiFiPwd=pwd or empty for none     
+COLLECT_READINGS=8 ; Number of readings to collect before send 0to30   
+SEND_OFFSET_MIN=7 ;minutes to wait after collection complete 0-30   
+TIMER_POST_TOUT_MS=9000; Gateway Timeout (ms)    
+
+[PROVIDER]   ;  Create at monitormywatershed.org/sites/xxxx   
+CLOUD_ID=data.enviroDIY.com   ;only supports MMW
+REGISTRATION_TOKEN= your_token_xxb0 ; registration token   
+SAMPLING_FEATURE= your_token_xxb1  ; Sampling feature    
+
+[UUIDs]  ; Unique your_UUIDs below    
+ITROLL_DEPTH_UUID=        13770473-c058-4ef8-b0a9-2cfea0a710b0 ;Gage height ft LT500    
+ITROLL_TEMP_UUID=         ea094242-29a9-45ac-8748-2a4987967214 ;Temperature LT500 Temp   
+KellerXxlevel_Height_UUID=e94cee5e-2717-4ef3-86b2-cf77e3f66c1a ;Gage height Keller_Acculevel_gageHeight   
+KellerXxlevel_Temp_UUID=  3206fb67-7690-40ac-978a-33fa2df88605 ;Temperature Keller_Acculevel_Temp   
+DIGI_RSSI_UUID=           ac3c5798-2004-4fc3-9679-111977c6b0a8 ;Received signal strength indication (Digi_Cellular_RSSI)   
+Batt_UUID=                2ab799ea-0ff5-4798-b9a6-9549345f7310 ;Battery voltage EnviroDIY_Mayfly_Batt   
+SampleNumber_UUID=        199c4833-482b-43af-a0da-8db5fdc64871 ;Sequence number EnviroDIY_Mayfly_SampleNum   
+Volt0_UUID=               39aa2b45-29e1-4885-9fb9-b5fdb2955460 ;Percent full scale (Digi_Cellular_SignalPercent)   
+
+https://github.com/neilh10/ModularSensors/releases/tag/v0.25.0.release1_200812b
 
 ## Mayfly Board Customization stored in EEPROM
 (branch rel1_dvlp1m) ModularSensors base 0.24.5:  Individual Mayfly board configuration can be stored in EEPROM.  
@@ -17,6 +59,8 @@ BOARD_REV=0.5b    (10chars)
 The values are programmed into the EEPROM through fields in ms_cfg.ini, and a programming command in the sections [COMMON] or [BOOT] caused the values to be programmed into the EEPROM.   On subsequent resets, the EEPROM is read first, and then if a ms_cfg.ini is present, those name=value pairs are read and replace any vale from the EEPROM.
 
 This feature supports a Mayfly being deployed with no modems, and the only way of accessing the data is a field replacement of the micro SD card. The retrieved SD card will have all the nodes information coded onto the micro SD card, so it can be uniquely identified when the files are copied off the micro SD card.     
+
+
 
 ## Individual Node geographical configuration;  microSD ms_cfg.ini  - v0.17.2b.nh
 ### New files to ModularSensors/v0.17.2b.nh
