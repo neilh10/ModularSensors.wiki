@@ -1,4 +1,9 @@
-Welcome to the forked [ModularSensors](https://github.com/EnviroDIY/ModularSensors/wiki) wiki! This fork adds features that I consider make deployment more reliable. ModularSensors as a whole is for technicians/scientists who need specific configurations of sensors.    
+Welcome to my fork of the [ModularSensors](https://github.com/EnviroDIY/ModularSensors/wiki) repo! This fork adds features that I consider make field deployment of ModularSensors defined configurations more reliable.    
+
+ModularSensors is a fantastic resource for scientists (and anybody else) who can write software and need to build specific configurations of environmental sensors.    
+
+This fork, by providing pre-tested pre-defined configuration of sensors, in a binary format, enables a wider audience of environmentalists to deploy monitoring instruments. The features (and methods) defined here allow anybody to do this, and also to manage a project for scaling deployments.
+   
 New [Features Notes](https://github.com/neilh10/ModularSensors/wiki/1a-Feature-notes).   
 [Release Notes](https://github.com/neilh10/ModularSensors/wiki/2a-Release-Notes)   
 
