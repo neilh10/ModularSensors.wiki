@@ -2,9 +2,14 @@
 2020 Aug 12: Three pre-defined releases   https://github.com/neilh10/ms_releases  
 
 xxTu_EC.hex ~ A Stream Disconnect using Relative EC. Battery powered and serviced by bootnet access to microSD. Site config stored in EEPROM.
-   
-xxTu_LT5.hex ~ A Stream depth monitor using redundant Insitu LT500 and Keller Acculevel sensors, reporting in over an XBEE LTE xb3m1. All config is on the microSD ms_cfg.ini   The sensors are; water depth, water temperature, Mayfly Batter V, Ext V battery V, RSSI, sequence number.    
-xxTU_test.hex ~ As above but using XBEE WiFI S6.  
+ \/---- Line Saved to TU_RC_test05a_2020-08-20.csv ----\/
+2020-08-19 18:54:00,1,4.139,4.0735,-38
+
+xxTU_test.hex ~ A simple MMW reliable delivery test program using XBEE WiFI S6. Sensors SampleNumber_UUID, Batt_UUID, Volt0_UUID, DIGI_RSSI_UUID. It generates a log of all POSTs, whether passed or not, and shows retrys. Format ms_cfg.ini    WiFi    
+
+xxTu_LT5.hex ~ A Stream depth monitor using redundant Insitu LT500 and Keller Acculevel sensors, reporting in over an XBEE LTE xb3m1. All config microSD:ms_cfg.ini   
+The sensors are; ITROLL_DEPTH_UUID, ITROLL_TEMP_UUID, KellerXxlevel_Height_UUID, KellerXxlevel_Temp_UUID, DIGI_RSSI_UUID, Batt_UUID, Volt0_UUID, SampleNumber_UUID
+
 
 an example ms_cfg.ini:    
 [COMMON]      
