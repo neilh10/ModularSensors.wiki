@@ -1,7 +1,7 @@
 Summary: Measure Vbat accurately with R divider on AA0. Cost is about 3uA through R+R divider. 
 
 Two 1M Resistors  Leaded Through Hole ,1/8W   
-1 10nF (or 100nF) C sampling capacitor from GND to adc mid 1M resistors.
+1 10nF (or 100nF) C sampling capacitor from GND to AA0.      
 OneShort 2.5" wire wrap wire,  stripped both ends approx 1/8" and 1/4"    
 Shrink wrap as needed, for protection (?1/8" & 1/4"  )     
 
