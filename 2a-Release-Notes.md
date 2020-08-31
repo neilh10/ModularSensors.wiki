@@ -16,7 +16,7 @@ https://github.com/neilh10/ModularSensors/releases/tag/v0.25.0.release1_200812b
 
 # 2020 July [release1 examples\tu_xx01  ] LT500/Acculevel & EC
   
-
+** release still wip **    
 This is a Mayfly build with two .hex images, tag v0.25.0.release1_200708  
 
  standalone Electrical Conductivity     
@@ -44,9 +44,10 @@ The LT500 uses a custom SDI-12 interface board B033 that plugs into a groove con
 The Acculevel uses the Mayfly  RS485 wingboard.   
 This requires a Digi XB3 LTE Modem.  Its tested with a verizon SIM. The verizon SIM is tied to the Digi Modem at configuration.   
 
-B033 PCB tbd   
-B033 Schematic tbd  
-B033 BOM tbd  
+Wingboard B033 for SDI-12 interface
+ PCB tbd   
+ Schematic tbd  
+ BOM tbd  
 
 
 
