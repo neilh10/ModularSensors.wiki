@@ -3,10 +3,11 @@
 Reliable Data Delivery to MMW.   
 Image Named and adds it to .log file
 POST log file DBGyymm.log can be enabled.   
-Mayfly build with 4 .hex images 
-LT500/Acculevel to MMW with either Digi LTE CAT-M1  or Digi WiFi S6 with DBGyymm.log     
-EC standalone  
-Simple stress tester to MMW over Digi WiFi with DBGyymm.log
+Mayfly build with 4 .hex images    
+- LT500/Acculevel to MMW with Digi LTE CAT-M1. DBGyymm.log enabled     
+- As above but uses Digi WiFi S6. Mostly a test build.    
+- EC standalone  
+- Simple stress tester to MMW over Digi WiFi. DBGyymm.log enabled
 
 https://github.com/neilh10/ms_releases   
 
