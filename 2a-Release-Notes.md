@@ -1,9 +1,9 @@
 # 2020 Aug [release1 examples\tu_xx01  ] LT500/Acculevel & EC
-**release notes WIP**  
+ 
 Reliable Data Delivery to MMW.   
 Image Named and adds it to .log file
 POST log file DBGyymm.log can be enabled.   
-Mayfly build with test images 
+Mayfly build with 4 .hex images 
 LT500/Acculevel to MMW with either Digi LTE CAT-M1  or Digi WiFi S6 with DBGyymm.log     
 EC standalone  
 Simple stress tester to MMW over Digi WiFi with DBGyymm.log
@@ -15,7 +15,7 @@ https://github.com/neilh10/ModularSensors/releases/tag/v0.25.0.release1_200812b
 
 
 # 2020 July [release1 examples\tu_xx01  ] LT500/Acculevel & EC
-**release notes WIP**    
+  
 
 This is a Mayfly build with two .hex images, tag v0.25.0.release1_200708  
 
