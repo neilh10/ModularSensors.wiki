@@ -1,6 +1,6 @@
 Summary: Measure Vbat accurately with R divider on AA0. Cost is about 3uA through R+R divider. 
 
-Two 1M Resistors  Leaded Through Hole ,1/8W   eg RNF18FTD1M00  1% 100ppm
+Two 1M Resistors  Leaded Through Hole ,1/8W   eg RNF18FTD1M00  1% 100ppm    
 1 10nF (to 100nF) C sampling capacitor from GND to AA0. 10nF Cer Kemet C410C103K5R5TA7200  or Vishay K103K10X7RF5UH5   
 OneShort 2.5" wire wrap wire,  stripped both ends approx 1/8" and 1/4"    
 Shrink wrap as needed, for protection (?1/8" & 1/4"  )     
