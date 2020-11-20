@@ -5,10 +5,10 @@ One 10nF (to 100nF) C sampling capacitor from GND to AA0. 10nF Cer Kemet C410C10
 One Short 2.5" wire wrap wire,  stripped both ends approx 1/8" and 1/4"    
 Shrink wrap as needed, for protection (?1/8" & 1/4"  )     
 
-1. Wind the resistors as shown, 100K&10n to 1M. and solder one end to to 1/4" stripped    
-2. Solder JP2 - GND  100K&10n
-3. Solder JP2 - Vbat 1M
-4. Solder wire wrap 1/4" to AA0 and cut off excess
+a. Wind the resistors as shown, 100K&10n to 1M. and solder one end to to 1/4" stripped    
+b. Solder per [1] - GND  100K&10n
+c. Solder per [2] - Vbat 1M
+d. Solder per [3] - wire wrap 1/4" to AA0 and cut off excess
 
 
 [[/images/MayflyEco_02a.jpg| ECO 02]]  
