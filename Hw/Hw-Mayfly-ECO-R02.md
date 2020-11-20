@@ -6,10 +6,10 @@ One Short 2.5" wire wrap wire,  stripped both ends approx 1/8" and 1/4"
 Shrink wrap as needed, for protection (?1/8" & 1/4"  ) 
     
 With no power, and now wires attached to the Mayfly    
-a. Wind the resistors as shown, 100K&10n to 1M. and solder one end to to 1/4" stripped       
+a. Wind the resistors as shown, 100K&10n to 1M. and solder wire 1/4" stripped to common R       
 b. Solder to [1] - GND  100K&10nF     
 c. Solder to [2] - Vbat 1M     
-d. Solder to [3] - wire wrap 1/4" to AA0 and cut off excess    
+d. Solder to [3] - wire wrap to AA0 and cut off excess    
 
 
 [[/images/MayflyEco_02a.jpg| ECO 02]]  
