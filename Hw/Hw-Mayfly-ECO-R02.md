@@ -11,4 +11,4 @@ Shrink wrap as needed, for protection (?1/8" & 1/4"  )
 4. Solder wire wrap 1/4" to AA0 and cut off excess
 
 
-[[../images/MayflyEco_01a.jpg| ECO 01]]  
+[[/images/MayflyEco_02a.jpg| ECO 01]]  
