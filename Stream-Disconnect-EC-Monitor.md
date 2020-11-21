@@ -8,6 +8,7 @@ The EC sensor uses the Mayfly's analog port to measure a very crude Electrical C
 
 
 The Mayfly Wingboard "EC Interface" Sensor is used to interface to the electrodes    
+See   ec_interface at [https://github.com/neilh10/hw_mayfly](https://github.com/neilh10/hw_mayfly)  ->[https://github.com/neilh10/hw_mayfly/tree/main/ec_interface](https://github.com/neilh10/hw_mayfly/tree/main/ec_interface)      
 
 [[/images/EC_Interface_B032r2ann.jpg]]    
 see hardware tbd. (build, schematic etc tbd)  
