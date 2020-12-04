@@ -33,6 +33,6 @@ This enables the accurate measurement of the external replaceable battery. See [
 
 
 The electrodes are pretty simple - 40ft cable store bought cable - with wall plug end cutoff and crimp connectors applied for easy connection.   
-Two are shown here    
-[[/images/EC_withElectrodesA.jpg]]
+Modify the end plug so it can't be inserted in wall socket ~ bend the earth lug through 90degrees, and twist the two spade plugs.   
+
 
