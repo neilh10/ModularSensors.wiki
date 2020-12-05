@@ -1,4 +1,5 @@
-Summary: Superseded. Use ECO R02. Was: (Measure Vbat accurately with R divider on AA0. Cost is about 3uA through R+R divider. )
+Summary: Superseded. Use ECO R04. Was: (Measure Vbat accurately with R divider on AA0. Cost is about 3uA through R+R divider. )
+(this was used on one board sn:'MAYFLY160322' marked as part of rev:'0.5bR03')
 
 Two 1M Resistors  Leaded Through Hole ,1/8W   eg RNF18FTD1M00  1% 100ppm    
 1 10nF (to 100nF) C sampling capacitor from GND to AA0. 10nF Cer Kemet C410C103K5R5TA7200  or Vishay K103K10X7RF5UH5   
