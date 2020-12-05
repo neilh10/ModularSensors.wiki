@@ -1,5 +1,5 @@
 Summary: Measure Vbat accurately with R divider on AA0. Cost is about 3uA through R+R divider. 
-
+(this was R02 need to update board)
 One 1M/battery and 100K/Ground Resistors  Leaded Through Hole ,1/8W   eg RNF18FTD1M00  1% 100ppm    & RNF18FTD100K  1% 100ppm 
 One 10nF (to 100nF) C sampling capacitor from GND to AA0. 10nF Cer Kemet C410C103K5R5TA7200  or Vishay K103K10X7RF5UH5   
 One Short 2.5" wire wrap wire,  stripped both ends approx 1/8" and 1/4"    
