@@ -1,4 +1,4 @@
-Summary: Superseded. Use ECO R04. Was: (Measure Vbat accurately with R divider on AA0. Cost is about 3uA through R+R divider. )
+Summary: Superseded. Use ECO R04. Was: (Measure Vbat accurately with R divider on AA0. Cost is about 3uA through R+R divider. )    
 (this was used on one board sn:'MAYFLY160322' marked as part of rev:'0.5bR03')
 
 Two 1M Resistors  Leaded Through Hole ,1/8W   eg RNF18FTD1M00  1% 100ppm    
