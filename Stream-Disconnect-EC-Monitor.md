@@ -26,7 +26,8 @@ A power cable with an inline electrolytic capacitor provides connection from D c
 [[/images/PowerCable3V6LiSOCL2ann.jpg]]
 
 The Mayfly is modified per   
-[Mayfly-ECO-02](/neilh10/ModularSensors/wiki/Hw-Mayfly-ECO-02) to provide a reduction of 11.  By measurement a 1M/100K better matched the ADS1115 input impedance and gave better accuracy than 1M/1M.    
+[Mayfly-ECO-R04](/neilh10/ModularSensors/wiki/Hw-Mayfly-ECO-R04) to provide a reduction of 11.  By measurement a 1M/100K better matched the ADS1115 input impedance and gave better accuracy than 1M/1M.    
+
 This enables the accurate measurement of the external replaceable battery. See [Mayfly standard battery measurement accuracy](https://www.envirodiy.org/topic/battery-measurement-accuracy/)
 
 
