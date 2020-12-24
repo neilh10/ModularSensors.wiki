@@ -10,9 +10,8 @@ optional .....
 * Solar Panel 5V  5W (or similar to deployed target)
 * [LiIon Battery Monitoring Cable](https://github.com/neilh10/ModularSensors/wiki/Test-equipment-cable-monitor-LiIon)
 
-## Do the following tests 
+## Unit  tests 
 * Monitor Power and check sleep current.[Test01.Power-Demand-Management](https://github.com/neilh10/ModularSensors/wiki/Test01.Power-Demand-Management)   
-* Read configuration from sd card Mayfly.ini   
 * Use SampleNum and Vproc to verify basic operation   
 * Read sensors enabled   
 * Test with Xbee XB2B  WiFi (focus on reliability and power savings).   
