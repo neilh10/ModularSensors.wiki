@@ -18,7 +18,10 @@ optional .....
 * Test with Xbee XB2B  WiFi (focus on reliability and power savings).   
 * Test with Digi LTE Cat-M1      
 
-## Stability tests 
+## Stability test on WiFi
+Run for a week with accelerated testing of 2minute sampling time.   
+
+## Stability tests on Cellular LTE
 Configuration : this assumes a Mayfly, with microSD card, LiIon battery, and any sensors.    
 micros SDHC UHS-I Card 16GB ~ partially white so can be written on.     
 The mayfly modem is Mayfly LTE adapter + CAT-M1 Digi XB3-C-A2-UT-001 + flat patch antenna SRFC011-100  4.1dbi    
