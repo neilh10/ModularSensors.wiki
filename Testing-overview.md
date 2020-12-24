@@ -11,11 +11,13 @@ optional .....
 * [LiIon Battery Monitoring Cable](https://github.com/neilh10/ModularSensors/wiki/Test-equipment-cable-monitor-LiIon)
 
 ## Unit  tests 
-* Monitor Power and check sleep current.[Test01.Power-Demand-Management](https://github.com/neilh10/ModularSensors/wiki/Test01.Power-Demand-Management)   
 * Use SampleNum and Vproc to verify basic operation   
 * Read sensors enabled   
-* Test with Xbee XB2B  WiFi (focus on reliability and power savings).   
-* Test with Digi LTE Cat-M1      
+* Test with Xbee XB2B  WiFi (focus on reliability and power savings) configured to MMW.   
+* Test with Digi LTE Cat-M1 configured to MMW.    
+  
+optional    
+* Monitor Power and check sleep current.[Test01.Power-Demand-Management](https://github.com/neilh10/ModularSensors/wiki/Test01.Power-Demand-Management)   
 
 ## Stability test on WiFi
 Run for a week with accelerated testing of 2minute sampling time.   
