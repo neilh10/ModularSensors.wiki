@@ -1,16 +1,22 @@
-**Tools**
+**Equipment/Tools**
+* Mayfly 0.5b for stability monitoring 
 * [FTDI monitoring cable](https://github.com/neilh10/ModularSensors/wiki/Test-Equipment-Cable-Monitor-FTDI) - no power supplied or reset applied.
-* [LiIon Battery Monitoring Cable](https://github.com/neilh10/ModularSensors/wiki/Test-equipment-cable-monitor-LiIon)
-* Mayfly for stability monitoring with microSD 
+* microSD uSD ~ SDSQUNB-016G (white, can write an ID) SanDisk Utra microSDHC UHS-I 16GB Range:-25Cto85C 
+* LiIon Battery 4AHr   Adafruit-354, Charging temperature 0 to +45C, discharge -20 to +60C
+* XB2B-WFWT-001 (wire antenna) or any of XB2B-WFxx
+
+optional ..... 
+* Pimoroni AM2320 –Temperature/Humidity  Adafruit-3721
 * Solar Panel 5V  5W (or similar to deployed target)
+* [LiIon Battery Monitoring Cable](https://github.com/neilh10/ModularSensors/wiki/Test-equipment-cable-monitor-LiIon)
 
 ## Do the following tests 
-* Monitor Power and check sleep current.[Test01.Power-Demand-Management](https://github.com/neilh10/ModularSensors/wiki/Test01.Power-Demand-Management)
-* Read configuration from sd card Mayfly.ini 
+* Monitor Power and check sleep current.[Test01.Power-Demand-Management](https://github.com/neilh10/ModularSensors/wiki/Test01.Power-Demand-Management)   
+* Read configuration from sd card Mayfly.ini   
 * Use SampleNum and Vproc to verify basic operation   
 * Read sensors enabled   
-* Test with Xbee S6 WiFi (focus on reliability and power savings). 
-* Test with Digi LTE Cat-M1     
+* Test with Xbee XB2B  WiFi (focus on reliability and power savings).   
+* Test with Digi LTE Cat-M1      
 
 ## Stability tests 
 Configuration : this assumes a Mayfly, with microSD card, LiIon battery, and any sensors.    
