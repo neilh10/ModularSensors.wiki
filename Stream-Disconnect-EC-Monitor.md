@@ -33,7 +33,13 @@ This enables the accurate measurement of the external replaceable battery. See [
 
 
 
-The electrodes are pretty simple - 40ft cable store bought cable - with wall plug end cutoff and crimp connectors applied for easy connection.   
-Modify the end plug so it can't be inserted in wall socket ~ bend the earth lug through 90degrees, and twist the two spade plugs.   
+The electrodes are pretty simple - 40ft cable store bought cable - with wall plug end cutoff and crimp connectors applied for easy connection.    
+
+Modify the end plug as below - ~ bend the earth lug through 90degrees until it breaks off, modify one prong so that it has a kink in it. Apply a sealant round the electrode ( eg Dow Corning RTV Sealant 734 ).    
+The top straight electrode would be at the surface of the water, and the bent electrode would be fully immersed as the water level rises.   
+   
+[[/images/EC_electrodeWithCord.jpg]]
+
+
 
 
