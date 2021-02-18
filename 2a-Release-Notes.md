@@ -1,3 +1,13 @@
+# 2021 Feb [release1 examples\tu_xx01  ] 
+
+- Low Battery monitoring
+- Time (local wall time) can be entered from terminal (for easy _EC/standalone time setting)
+- Digital sensors information stored in "log".csv
+
+( still testing for .hex to release https://github.com/neilh10/ms_releases)
+
+https://github.com/neilh10/ModularSensors/tree/v0.27.5.release1_210203
+
 # 2020 Aug [release1 examples\tu_xx01  ] LT500/Acculevel & EC
  
 Reliable Data Delivery to MMW.   
