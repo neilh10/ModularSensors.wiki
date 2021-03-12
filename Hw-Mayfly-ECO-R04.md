@@ -5,7 +5,7 @@ One 10nF (to 100nF) C sampling capacitor from GND to AA0. 10nF Cer Kemet C410C10
 One Short 2.5" wire wrap wire,  stripped both ends approx 1/8" and 1/4"    
 Shrink wrap as needed, for protection (?1/8" & 1/4"  ) 
     
-With no power, and now wires attached to the Mayfly    
+With no power, and no wires attached to the Mayfly    
 a. Wind the resistors as shown, 100K&10n to 1M. and solder wire 1/4" stripped to common R       
 b. Solder to [1] - GND  100K&10nF     
 c. Solder to [2] - Vbat 1M     
