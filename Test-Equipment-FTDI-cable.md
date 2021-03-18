@@ -14,4 +14,7 @@ The standard mayfly rev 0.5b has a connection between DTR to C4 and reset that c
 This is very bad for doing passive stability monitoring.  Its useful for ensuring the board always responds to a programming request, and this can still be done through the USB.    
 The J2 ports, also supports USB5V which will provide some power to the board, and FTDI TX to the Mayfly's RX which provides some leakage power. 
 
-For realistic in the field stability testing, only want the power to come from the Mayfly's sources, ie typically LiBattery or USB5V/Solar 
+For realistic in the field stability testing, only want the power to come from the Mayfly's sources, ie typically LiBattery or USB5V/Solar   
+
+[[/images/FtdiDebugConnectorModifiedTxOnly.jpg| FTDI Connector Modified for Tx Only]]  
+
