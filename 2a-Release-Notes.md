@@ -1,5 +1,18 @@
-# 2021 Feb [release1 examples\tu_xx01  ] 
+# 2021 Apr 0.28.3 [release1 examples\tu_xx01  ] 
+- Low Battery monitoring
+- Can use the new "Mayfly Modbus" wingboard KNH002    
+- If the "Mayfly Modbus" has STC3100, battery monitoring IC, then this will be polled.
+- Time (local wall time) can be entered from terminal (for easy _EC/standalone time setting)
+- Digital sensors information stored in the uSD standard "log".csv    
 
+Test Target mayfly_0.28.3_210408_0946_LT5_lte.hex: Mayfly logger with redundant gauges (LT500 + Keller Acculevel,) reporting over Verizon Digi LTE, 
+ 4400mAh LiIon battery and 5W Solar Panel, built from examples\tu_xx01  using ms_cfg.h_LT5_lte configuration.  
+The hardware consists of Mayfly 0.5b, "Mayfly Modbus" wingboard KNH002rev6, an SDI-12 interface board to Insitu LT500    
+https://github.com/neilh10/ModularSensors/releases/tag/v0.28.01.release1_210213   
+
+# 2021 Feb 0.27.5 [release1 examples\tu_xx01  ] 
+Results: required a number of bug fixes for the SDI-12 protocol    see 0.28.3    
+Eventually a release was made that resulted in 6weeks of steady testing    
 - Low Battery monitoring
 - Time (local wall time) can be entered from terminal (for easy _EC/standalone time setting)
 - Digital sensors information stored in "log".csv
