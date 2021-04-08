@@ -1,10 +1,11 @@
-Stability monitoring or integration "verification testing benefit from having a non-intrusive FTDI monitoring cable attached and then logging all the routine operations of the device under test.    
+Stability monitoring or integration "verification" testing benefits from having a non-intrusive FTDI monitoring cable attached and then logging all the routine operations of the device under test.    
+
 A simple version of this can use an available Raspberry Pi (rPi) with spare Type USB port and networking cable.    
 a) Standard rPi 3 or 4 which has USB and Networking ports     
 b) rPi Zero with USB and Ethernet expansion .....
 
-I like to record all the output to the file system - I use minicom - and also to make the file system accessible from the network with samba.    
-Logging into the rPi    say its called rpi3mon ;     
+I like to record all the output to the file system - I use minicom - and also to make the file system accessible from the network with samba. Though I've also found that the free version of [Bitvise Client](https://www.bitvise.com/download-area) two panel "Remote Files" is pretty good.    
+Logging/SSH (Bitvise  into the rPi    say its called rpi3mon ;     
 $ sudo apt update   
 $ sudo apt-get install minicom     
 $ mkdir share      # put all minicom log files    
