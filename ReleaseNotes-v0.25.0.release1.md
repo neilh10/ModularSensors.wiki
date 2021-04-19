@@ -32,9 +32,3 @@ Prior to 2020 June 3
 
 Prior 2020 May - SAMD51 support   
 
-commit 6439a56aed24e81b2a7d1ca5d9d4d12e179e3a49
-Author: Sara Damiano <sdamiano@stroudcenter.org>
-Date:   Thu May 14 17:45:01 2020 -0400
-
-    Fix modem battery voltage
-
