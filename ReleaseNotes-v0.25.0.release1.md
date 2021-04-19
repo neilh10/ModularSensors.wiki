@@ -1,13 +1,12 @@
-Built from examples/tu_xx01/src/tu_xx01.cpp  tag : v0.25.0.release1_200906 
-Release notes from 0.21.4. (2019 May10)
-- reliable delivery to MonitorMyWatershed (EnviroDIYPublisher.xxx)
-   built with ms_cfg.h_LT5  ~ LT5/SDI12 & Acculevel/RS485
+Built from examples/tu_xx01/src/tu_xx01.cpp  tag : v0.25.0.release1_200906   
+Release notes from 0.21.4. (2019 May10)   
+- reliable delivery to MonitorMyWatershed (EnviroDIYPublisher.xxx)   
+   built with ms_cfg.h_LT5  ~ LT5/SDI12 & Acculevel/RS485    
 - EC simple prong sensor from processor ADC/ and 3.6V LiIon primary battery.    
-  built with ms_cfg.h_EC   
+  built with ms_cfg.h_EC     
 
 
-added sensor/analogElecConductivity.   
-
+Added sensor/analogElecConductivity.   
 Added build configuration name    
 Expanded uSD:ms_cfg.ini for a number of parameters to support new reliable delivery   
     SendEveryX=8   
