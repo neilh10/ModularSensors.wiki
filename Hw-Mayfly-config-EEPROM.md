@@ -22,3 +22,6 @@ Board: mayfly rev:'0.5bR04' sn:'MAYFLY180347'
 
 https://github.com/neilh10/ModularSensors/blob/release1/src/LoggerBaseExtCpp.h : void Logger::printFileHeaderExtra(Stream* stream)     
       stream->print(F("Board: "));		
+
+
+The App section is more complex, but follow the same principles. See examples in https://github.com/neilh10/ModularSensors/tree/release1/examples/tu_xx01/src/ini_opts     
