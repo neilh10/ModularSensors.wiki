@@ -14,7 +14,7 @@ EEPROM_WRITE=YES ;Last operation
 
 The ms_cfg.ini is read from the 
 The code for managing this is in     
-<a href="https://github.com/neilh10/ModularSensors/blob/release1/src/iniHandler.h" target="_blank" rel="noopener"><span>github.com/neilh10/ModularSensors/blob/release1/src/iniHandler.h</span> </a>.   
+<a href="https://github.com/neilh10/ModularSensors/blob/release1/src/iniHandler.h" target="_blank" ><span>github.com/neilh10/ModularSensors/blob/release1/src/iniHandler.h</span> </a>.   
 See 
 <a href="https://github.com/neilh10/ModularSensors/blob/release1/examples/tu_xx01/src/tu_xx01.cpp" target="_blank" rel="noopener"><span>github.com/neilh10/ModularSensors/blob/release1/examples/tu_xx01/src/tu_xx01.cpp</span> </a>   for how it is called.       
 
