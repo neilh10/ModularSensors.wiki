@@ -20,7 +20,7 @@ TIME_ZONE=-8  ; -12 to +12
 WiFiId=YourNetSsid   
 ;WiFiPwd=   ; or none   
 
-[PROVIDER]   
+[PROVIDER_MMW]   
 ; From provider, replace below as needed   
 CLOUD_ID=data.enviroDIY.com   
 REGISTRATION_TOKEN=12345678-f918-4527-8468-add-Your-Own   
