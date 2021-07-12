@@ -1,16 +1,17 @@
-The Mayfly mega1284 has internal EEPROM onboard that can be configured to hold board specific data.
+The Mayfly mega1284 has internal EEPROM onboard that can be configured to hold board specific data.    
 I've divided this into two sections    
-1) Mayfly board specific configuration  - serial number, hardware revision   
-2) Mayfly application specific configuration.    
+1) Mayfly board specific configuration  - [BOOT] serial number, hardware revision   
+2) Mayfly Application specific configuration. All other Application configuration          
 To program a specific Mayfly board EEPROM it uses a simple ms_cfg.ini for board specific configuration.    
 
-uSD ms_cfg.ini has a section    
+uSD ms_cfg.ini has sections    
 [BOOT]   
 ; For configuring a Mayfly with unique info from [BOOT]   
 BOARD_NAME=mayfly   
 BOARD_SN=MAYFLY180347   
 BOARD_REV=0.5bR04    
-EEPROM_WRITE=YES ;Last operation   
+EEPROM_WRITE=DEFAULT_APP_EEPROM ; Initialize the non-boot data then write,      
+EEPROM_WRITE=YES ;Last operation in [BOOT] section      
 
 The ms_cfg.ini is read from the 
 The code for managing this is in     
@@ -26,7 +27,8 @@ Board: mayfly rev:'0.5bR04' sn:'MAYFLY180347'
       stream->print(F("Board: "));		
 
 
-The App section is more complex, but follow the same principles. See examples in     
+The App section is more complex, but follow the same principles. These are [COMMON]  [NETWORK] [PROVIDER_MMW] [USER]     
+ See examples in     
 <a href="https://github.com/neilh10/ModularSensors/tree/release1/examples/tu_xx01/src/ini_opts" target="_blank" rel="noopener"><span>github.com/neilh10/ModularSensors/tree/release1/examples/tu_xx01/src/ini_opts</span> </a>.   
 
 https://github.com/neilh10/ModularSensors/releases/tag/v0.28.5.release1_210711 new features
@@ -36,4 +38,14 @@ If exist ms_cfg.ini1 it is parsed, rename to ms_cfg.ini1run and the system reboo
 If exist ms_cfg.ini it is parsed and then the system is started.
 
 Typically ms_cfg.ini0 provides board level EEPROM initialization. To initialize just the App section of the eeprom 
+[COMMON]
+GEOGRAPHICAL_ID="Information - Initializing APP section"
+[BOOT]  
+EEPROM_WRITE=DEFAULT_APP_EEPROM ; Initialize the non-boot data then write,
     
+Typically ms_cfg.ini1 provides App level initilization, that can be written to EEPROM, renames ms_cfg.ini1 so won't execute again, and then reboots.
+This has the working sections  [COMMON]  [NETWORK] [PROVIDER_MMW]
+followed by doing the actual write
+[USER]
+ACTION=WRITE ; Last line writing App to EEPROM
+
