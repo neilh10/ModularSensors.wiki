@@ -2,6 +2,7 @@ The Mayfly mega1284 has internal EEPROM onboard that can be configured to hold b
 I've divided this into two sections    
 1) Mayfly board specific configuration  - [BOOT] serial number, hardware revision   
 2) Mayfly Application specific configuration. All other Application configuration          
+
 To program a specific Mayfly board EEPROM it uses a simple ms_cfg.ini for board specific configuration.    
 
 uSD ms_cfg.ini has section    
