@@ -25,4 +25,4 @@ I’m trying a power cable for easy field connection to solar Digikey A132530-ND
 The chamber has a Gortex pressure relief Digikey 1754-1487-ND and bulkhead cable grommets.    
 
 
-tbd ~ attaching to a pole with U-Bolts and 
+(tbd picture ?) ~ attaching to a pole with U-Bolts (McMaster 2936T71) and builders "16in Stainless-Steel Panel Anchors" HomeDepot.com 300456487
