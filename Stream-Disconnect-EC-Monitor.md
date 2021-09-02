@@ -1,6 +1,5 @@
-wip   
 
-This describes building a Mayfly Electrical Conductivity (EC) sensor, that is used for monitoring when a stream's hydro-graph reaches the disconnect stage. Also known as a "Connectivity Logger".    
+This describes building a Mayfly Electrical Conductivity (EC) sensor, that is used for monitoring when a stream's hydro-graph reaches the disconnect stage. Also known as a "Connectivity Logger" or "Stream Intermittency Logger" .    
 
 The EC sensor uses the Mayfly's analog port to measure a very crude Electrical Conductivity, and indicate when there is sharp decrease in conductivity as the dropping water level separates from the sensor plates.
 
@@ -8,7 +7,7 @@ The EC sensor uses the Mayfly's analog port to measure a very crude Electrical C
 
 
 The Mayfly Wingboard "EC Interface" Sensor is used to interface to the electrodes    
-See   ec_interface at [https://github.com/neilh10/hw_mayfly](https://github.com/neilh10/hw_mayfly)  ->[https://github.com/neilh10/hw_mayfly/tree/main/ec_interface](https://github.com/neilh10/hw_mayfly/tree/main/ec_interface)      
+See   ec_interface at [https://github.com/neilh10/ms_hardware](https://github.com/neilh10/ms_hardware)  ->[https://github.com/neilh10/ms_hardware/tree/master/ec_analog](https://github.com/neilh10/ms_hardware/tree/master/ec_analog)      
 
 [[/images/EC_Interface_B032r2ann.jpg]]    
 see hardware tbd. (build, schematic etc tbd)  
