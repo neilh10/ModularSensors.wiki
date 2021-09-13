@@ -1,4 +1,7 @@
-# 2021 Apr 0.28.3 [release1 examples\tu_xx01  ] 
+# 2021 Sept 0.30.0 [release1 examples\tu_xx01  ]   
+[Testing Release 0.30.0](docs/MS_0.30.0_testing210913.pdf "Testing Release 0.30.0")   
+
+# 2021 Apr 0.28.3 [release1 examples\tu_xx01  ]   
 - Low Battery monitoring
 - Can use the new "Mayfly Modbus" wingboard KNH002    
 - If the "Mayfly Modbus" has STC3100, battery monitoring IC, then this will be polled.
