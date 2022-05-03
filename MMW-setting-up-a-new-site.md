@@ -1,4 +1,3 @@
-DRAFT WIP    
 
 This pages describes how to register and setup new site and sensors of the fab https://monitormywatershed.org/  
 
@@ -22,7 +21,8 @@ Site Code - eg TURC-ID01a
 Site Name   Remote monitoring for TU location using Mayfly 1.1
 
 Latitude/Longitude  - click on map. If not being visible, on owners location.     
-<tbd>
+
+DRAFT WIP   
 
 ## Example ID02
 
