@@ -10,21 +10,109 @@ Core graphs should be first - they need to be entered first, and then management
 Press Register a Site
 
 ## Example ID01
-Plan - LT500 ~ water depth (feet) and temperature (C) first.
-Then equipment monitoring in the enclosure with Mayfly1.1
-Humidity (RH%) and Temperature (C)
-Equipment monitoring for
-Battery Voltage1 and Battery Voltage2
-SampleNumber  
+Plan - first - LT500 ~ water depth (feet) and temperature (C).   
+Then equipment monitoring in the enclosure with Mayfly1.1   
+Humidity (RH%) and Temperature (C)   
+Equipment monitoring for   
+Battery Voltage1 and Battery Voltage2  
+SampleNumber   
 
 Site Code - eg TURC-ID01a     
 Site Name   Remote monitoring for TU location using Mayfly 1.1
 
 Latitude/Longitude  - click on map. If not being visible, on owners location.     
 
-DRAFT WIP   
+Notes: Add context eg sensor type     
+
+Tick Notify me  and set to say 24hrs
+
+Register Site
+(It can be updated with the button EDIT.)  
+
+DRAFT WIP 
+Then, click "Manage Sensors" button
+Then, for a new Sensor click "+"      
+(research sensors, and nearest mapping to an available combination)    
+Sensor Manufacturer : Insitu    
+Sensor Model : Level TROLL 700 Data Logger    
+Measured Variable : lt700_depth
+Units: Foot 
+Sample Medium : Water
+Notes : Sensor LT500, depth 0-10ft.
+
+Then, for a new Sensor click "+"   
+
+Sensor Manufacturer : Insitu    
+Sensor Model : Level TROLL 700 Data Logger    
+Measured Variable : lt700_temperature
+Units: C 
+Sample Medium : Water
+Notes : Sensor LT500 temperature (C)
+
+Then, for a new Sensor click "+"   
+
+Sensor Manufacturer=EnviroDIY   
+Sensor Model= Mayfly Data Logger v1  
+Measured Variable = Sensiron_SHT40_Humidity    
+Units: %   
+Sampled Medium: Equipment   
+Notes: Mayfly v1 board mounted humidity monitor 
+Press button [Add New Sensor]   
+
+Then, for a new Sensor click "+"   
+
+Sensor Manufacturer=EnviroDIY   
+Sensor Model= Mayfly Data Logger v1  
+Measured Variable = Sensiron_SHT40_Temperature    
+Units: C   
+Sampled Medium: Equipment   
+Notes: Mayfly v1 board mounted temperature monitor 
+Press button [Add New Sensor]   
+
+Then, for a new Sensor click "+"
+
+Sensor Manufacturer=EnviroDIY   
+Sensor Model= Mayfly Data Logger   
+Measured Variable = EnviroDIY_Mayfly_Batt  
+Units: V   
+Sampled Medium: Equipment   
+Notes: LiIon Voltage (3.8-4.2V) (Filtered 10bit)     
+Press button [Add New Sensor]   
+
+Then, for a new Sensor click "+"
+
+Sensor Manufacturer=ALL   
+Sensor Model= External Voltage    
+Measured Variable = All_ExternalVoltage_Battery   
+Units: V   
+Sampled Medium: Equipment   
+Notes: Accurate (12bit) battery voltage (3.5-4.2V) 
+Press button [Add New Sensor]   
+
+
+Then, for a new Sensor click "+"
+
+Sensor Manufacturer=EnviroDIY   
+Sensor Model= Mayfly v1   
+Measured Variable = EnviroDIY_Mayfly_SanpleNum   
+Units: Count   
+Sampled Medium: Equipment   
+Notes: Record Number since last reset.   
+Press button [Add New Sensor]   
+
+
+Press button[BACK TO SITE DETAILS]
+Press  [VIEW TOKEN UUID LIST] 
+and [COPY]. Then paste it into the ms_cfg.ini file.
+  
 
 ## Example ID02
+
+The plan of the graph, variables, the order of creation is the way is is the way they are displayed, (not possible to change the display order).     
+For TU-RC its a solar powered regulated voltage being supplied to a PIT Tag monitoring system.    
+
+Suggested order is RegulatedVoltage, Current Max, Current Min, SolarVoltage, LiIon Voltage, Record Num
+Scroll to bottom and click button "Manage Sensors"
 
 Site Code - eg TURC-ID02a     
 Site Name   Remote monitoring for TU location ID02
@@ -41,11 +129,6 @@ Tick Notify me  and set to 24hrs
 Register Site
 (It can be updated with the button EDIT.     
 
-Consider Order of variables created, as this is the way they are displayed, and currently is not possible to change the display order.     
-For TU-RC its a solar powered regulated voltage being supplied to a PIT Tag monitoring system.    
-
-Suggested order is RegulatedVoltage, Current Max, Current Min, SolarVoltage, LiIon Voltage, Record Num
-Scroll to bottom and click button "Manage Sensors"
 Then, for a new Sensor click "+"      
 
 Sensor Manufacturer=ALL   
