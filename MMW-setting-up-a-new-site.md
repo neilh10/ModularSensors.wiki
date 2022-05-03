@@ -106,7 +106,7 @@ and [COPY]. Then paste it into a local file  uuids.txt.
 
 ## Example ID02
 
-The plan of the graph, variables, the order of creation is the way is is the way they are displayed, (not possible to change the display order).     
+The plan of the graph, variables, the order of creation is the way it is displayed, (not possible to change the display order).        
 For TU-RC its a solar powered regulated voltage being supplied to a PIT Tag monitoring system.    
 
 Suggested order is RegulatedVoltage, Current Max, Current Min, SolarVoltage, LiIon Voltage, Record Num
