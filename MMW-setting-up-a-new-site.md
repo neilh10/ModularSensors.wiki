@@ -2,12 +2,32 @@ DRAFT WIP
 
 This pages describes how to register and setup new site and sensors of the fab https://monitormywatershed.org/  
 
-Register account and login to landing page.    
+My suggestion is to plan how the viewers will examine the graphs on the page.    
+
+Core graphs should be first - they need to be entered first, and then management data at the end - entered last.   
+
+# Register account and login to landing page.    
 
 Press Register a Site
 
-Site Code - eg TU-RC-01a     
-Site Name   Remote monitoring for TU
+## Example ID01
+Plan - LT500 ~ water depth (feet) and temperature (C) first.
+Then equipment monitoring in the enclosure with Mayfly1.1
+Humidity (RH%) and Temperature (C)
+Equipment monitoring for
+Battery Voltage1 and Battery Voltage2
+SampleNumber  
+
+Site Code - eg TURC-ID01a     
+Site Name   Remote monitoring for TU location using Mayfly 1.1
+
+Latitude/Longitude  - click on map. If not being visible, on owners location.     
+<tbd>
+
+## Example ID02
+
+Site Code - eg TURC-ID02a     
+Site Name   Remote monitoring for TU location ID02
 
 Latitude/Longitude  - click on map. If not being visible, on owners location.     
 
