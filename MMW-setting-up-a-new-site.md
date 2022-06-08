@@ -34,68 +34,58 @@ Then, for a new Sensor click "+"
 (research sensors, and nearest mapping to an available combination)    
 Sensor Manufacturer : **Insitu**    
 Sensor Model : **Level TROLL 700 Data Logger**    
-Measured Variable : **lt700_depth **   
-Units: **Foot **  
-Sample Medium : **Water **  
+Measured Variable : **lt700_depth**   
+Units: **Foot**   
+Sample Medium : **Water**   
 Notes : **Sensor LT500, depth 0-10ft.**    
 
 Then, for a new Sensor click "+"   
 
-Sensor Manufacturer : Insitu    
-Sensor Model : Level TROLL 700 Data Logger    
-Measured Variable : lt700_temperature    
-Units: C    
-Sample Medium : Water    
-Notes : Sensor LT500 temperature (C)    
+Sensor Manufacturer : **Insitu**    
+Sensor Model : **Level TROLL 700 Data Logger**    
+Measured Variable : **lt700_temperature**    
+Units: **C**    
+Sample Medium : **Water**    
+Notes : **Sensor LT500 temperature (C)**    
 
 Then, for a new Sensor click "+"   
 
-Sensor Manufacturer=EnviroDIY   
-Sensor Model= Mayfly Data Logger v1  
-Measured Variable = Sensiron_SHT40_Humidity    
-Units: %    
-Sampled Medium: Equipment   
-Notes: Mayfly v1 board mounted humidity monitor    
+Sensor Manufacturer=**EnviroDIY**   
+Sensor Model= **Mayfly Data Logger v1**  
+Measured Variable = **Sensiron_SHT40_Humidity**    
+Units: **%**    
+Sampled Medium: **Equipment**   
+Notes: **Mayfly v1 board mounted humidity monitor**    
 Press button [Add New Sensor]    
 
 Then, for a new Sensor click "+"   
 
 Sensor Manufacturer=EnviroDIY   
-Sensor Model= Mayfly Data Logger v1  
-Measured Variable = Sensiron_SHT40_Temperature    
-Units: C   
-Sampled Medium: Equipment   
-Notes: Mayfly v1 board mounted temperature monitor   
+Sensor Model= **Mayfly Data Logger v1**  
+Measured Variable = **Sensiron_SHT40_Temperature**    
+Units: **C**   
+Sampled Medium: **Equipment**   
+Notes: **Mayfly v1 board mounted temperature monitor**   
 Press button [Add New Sensor]    
 
 Then, for a new Sensor click "+"
 
-Sensor Manufacturer=EnviroDIY    
-Sensor Model= Mayfly Data Logger v1      
-Measured Variable = EnviroDIY_Mayfly_Batt   
-Units: V   
-Sampled Medium: Equipment   
-Notes: LiIon Voltage (3.8-4.2V) (Filtered 10bit)     
+Sensor Manufacturer=**EnviroDIY**    
+Sensor Model= **Mayfly Data Logger v1**      
+Measured Variable = **EnviroDIY_Mayfly_Batt**   
+Units: **V**   
+Sampled Medium: **Equipment**   
+Notes: **LiIon Voltage (3.8-4.2V) (Filtered 10bit)**     
 Press button [Add New Sensor]   
 
 Then, for a new Sensor click "+"   
 
-Sensor Manufacturer=ALL   
-Sensor Model= External Voltage    
-Measured Variable = All_ExternalVoltage_Battery   
-Units: V    
-Sampled Medium: Equipment    
-Notes: Accurate (12bit) battery voltage (3.5-4.2V)     
-Press button [Add New Sensor]   
-
-Then, for a new Sensor click "+"
-
-Sensor Manufacturer=EnviroDIY   
-Sensor Model= Mayfly v1   
-Measured Variable = EnviroDIY_Mayfly_SanpleNum   
-Units: Count   
-Sampled Medium: Equipment   
-Notes: Record Number since last reset.   
+Sensor Manufacturer=**EnviroDIY**   
+Sensor Model= **Mayfly v1**   
+Measured Variable = **EnviroDIY_Mayfly_SampleNum**   
+Units: **Count**   
+Sampled Medium: **Equipment**   
+Notes: **Record Number since last reset.**   
 Press button [Add New Sensor]   
 
 
