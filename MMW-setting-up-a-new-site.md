@@ -24,7 +24,7 @@ Latitude/Longitude  - click on map. If not being visible, on owners location.
 
 Notes: Add context eg sensor type     
 
-Tick Notify me  and set to say 24hrs    
+Tick Notify me  and set to say **24hrs**    
 
 Register Site    
 (It can be updated with the button EDIT.)    
@@ -32,12 +32,12 @@ Register Site
 Then, click "Manage Sensors" button    
 Then, for a new Sensor click "+"      
 (research sensors, and nearest mapping to an available combination)    
-Sensor Manufacturer : Insitu    
-Sensor Model : Level TROLL 700 Data Logger    
-Measured Variable : lt700_depth    
-Units: Foot   
-Sample Medium : Water   
-Notes : Sensor LT500, depth 0-10ft.    
+Sensor Manufacturer : **Insitu**    
+Sensor Model : **Level TROLL 700 Data Logger**    
+Measured Variable : **lt700_depth **   
+Units: **Foot **  
+Sample Medium : **Water **  
+Notes : **Sensor LT500, depth 0-10ft.**    
 
 Then, for a new Sensor click "+"   
 
