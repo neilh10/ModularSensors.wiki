@@ -60,7 +60,7 @@ Press button [Add New Sensor]
 
 Then, for a new Sensor click "+"   
 
-Sensor Manufacturer=EnviroDIY   
+Sensor Manufacturer=**EnviroDIY**   
 Sensor Model= **Mayfly Data Logger v1**  
 Measured Variable = **Sensiron_SHT40_Temperature**    
 Units: **C**   
@@ -81,13 +81,22 @@ Press button [Add New Sensor]
 Then, for a new Sensor click "+"   
 
 Sensor Manufacturer=**EnviroDIY**   
-Sensor Model= **Mayfly v1**   
+Sensor Model= **Mayfly Data Logger v1**   
 Measured Variable = **EnviroDIY_Mayfly_SampleNum**   
 Units: **Count**   
 Sampled Medium: **Equipment**   
 Notes: **Record Number since last reset.**   
 Press button [Add New Sensor]   
 
+Then, for a new Sensor click "+"   
+
+Sensor Manufacturer=**Digi*   
+Sensor Model= **Digi Xbee3 Cellular LTE-M**   
+Measured Variable = **Digi_Cellular_RSSI**   
+Units: **Decibel milliWatt dBm (level)**   
+Sampled Medium: **Equipment**   
+Notes: **dBm of last connection attemp.**   
+Press button [Add New Sensor]   
 
 Press button[BACK TO SITE DETAILS]    
 Press  [VIEW TOKEN UUID LIST]  
