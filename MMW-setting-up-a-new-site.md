@@ -90,12 +90,12 @@ Press button [Add New Sensor]
 
 Then, for a new Sensor click "+"   
 
-Sensor Manufacturer=**Digi*   
+Sensor Manufacturer=**Digi**   
 Sensor Model= **Digi Xbee3 Cellular LTE-M**   
 Measured Variable = **Digi_Cellular_RSSI**   
 Units: **Decibel milliWatt dBm (level)**   
 Sampled Medium: **Equipment**   
-Notes: **dBm of last connection attemp.**   
+Notes: **Signal strength of last connection attempt (dBm)**   
 Press button [Add New Sensor]   
 
 Press button[BACK TO SITE DETAILS]    
