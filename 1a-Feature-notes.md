@@ -8,16 +8,18 @@
 
 5. The System needs to be **testable** and able to **characterize** essential subsystem. Any delivery of readings failure, needs to be discoverable, and identify it to the server people if needed. I have logs off all the communication attempts. And I have flushed out errors on the server, and still they haven't answered about other losses  
 
-Architectural Enhancements    
+## Architectural Enhancements    
  Readings are stored in persistent storage -for the Mayfly 1.1this the uSD.    
 Configurable elements are store in a human readable form in a ms_cfg.ini file (Mayfly1.1 on the uSD)   
 LiIon rechargeable battery of vary sizes starting at 2Ahr.   
 
 
-Differences with ModularSensors
-Reliability is always a Computer Science and engineering challenge. As of this date, ModularSensors(master) and server are not tested for reliability, or defined in a manner that is easy for a system integration test characterization. The features defined in this release are available when the core Modular Sensors team has cycles to accept them. I'm happy to do a PR if the core team has resources to discuss and define features.  
+## Differences with ModularSensors
+Reliability is always a Computer Science and engineering challenge.    
+As of this date, ModularSensors(master) and server are not tested for reliability, or defined in a manner that is easy for a system integration test characterization.    
+The extra features defined in the following release are available when the core Modular Sensors team has cycles to accept them. I'm happy to do a PR if the core team has resources to discuss and define features.  
 
-## Mayfly releases 
+# Mayfly releases 
 See https://github.com/neilh10/ModularSensors/releases for details
 
 2023 Mar 14 v0.34.1-abc  Based on Envirodiy (master) 0.34.0   
