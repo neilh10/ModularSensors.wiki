@@ -8,7 +8,7 @@
 
 5. The System needs to be **testable** and able to **characterize** essential subsystem. Any delivery of readings failure, needs to be discoverable, and identify it to the server people if needed. I have logs off all the communication attempts. And I have flushed out errors on the server, and still they haven't answered about other losses  
 
-Architectural Enhancements
+Architectural Enhancements    
  Readings are stored in persistent storage -for the Mayfly 1.1this the uSD.    
 Configurable elements are store in a human readable form in a ms_cfg.ini file (Mayfly1.1 on the uSD)   
 LiIon rechargeable battery of vary sizes starting at 2Ahr.   
