@@ -1,6 +1,6 @@
 # Modular Sensors Telemetry Target   
-1. Reliably Read sensors with a variety of industry interface protocols (RS485, SDI12, I2C, Analog..)    
-2. Field deployable resources should be configurable where possible. 
+1. Reliably Read sensors with a variety of industry interface protocols (RS485, SDI12, I2C, Analog..) using local solar power    
+2. Field deployable resources should be configurable where possible from data file, mscfg.ini. 
 3. Reliably deliver the readings to a cloud location over a variety of telemetry protocols.          
 3a. The telemetry should emulate a "walking boot net" - that is needs to be as reliable as "walking up" to a sensor with stored readings (eg Insitu LT500 stream gauge) and taking the readings off that device.   
 
@@ -18,16 +18,38 @@ Differences with ModularSensors
 Reliability is always a Computer Science and engineering challenge. As of this date, ModularSensors(master) and server are not tested for reliability, or defined in a manner that is easy for a system integration test characterization. The features defined in this release are available when the core Modular Sensors team has cycles to accept them. I'm happy to do a PR if the core team has resources to discuss and define features.  
 
 ## Mayfly releases 
-2020 Aug 12: Three pre-defined releases   https://github.com/neilh10/ms_releases  
+See https://github.com/neilh10/ModularSensors/releases for details
 
-xxTu_EC.hex ~ A Stream Disconnect using Relative EC. Battery powered and serviced by bootnet access to microSD. Site config stored in EEPROM.
- \/---- Line Saved to TU_RC_test05a_2020-08-20.csv ----\/
-2020-08-19 18:54:00,1,4.139,4.0735,-38
+2023 Mar 14 v0.34.1-abc  Based on Envirodiy (master) 0.34.0   
+A release and series of bug fixes v0.34.1-abc-release1_230314 v0.34.1-aba-release1_221227    
+Retrieves LT500/RS485 and sends over Digi Modems to destination (tested with MonitorMyWatershed.org)    
+
+2022 Oct 26  v0.33.1-aac based on Envirodiy (master)0.33.0    
+Testing with Mayfly 1.1,  RS485/KNH002rev7 to LT500 at default of 19200 E1    
+New hardware   
+removed ST3100 (not part of KNH002rev7)    
+
+2022 Feb 16  v0.32.2 [based on  Envirodiy (master)0.32.2 I think)    
+Wireless configurable - Digi LTE and S6 modules   
+
+2021 Aug 31 v0.30.0    
+Digi WiFi S6 now working.    
+Fuel Gauge ST3100    
+
+2021 Jul 12 az0.28.5    
+Like linux, parsing uSD ms_cfg.ini0, ms_cfg.ini1 then ms_cfg.ini    
+eeprom cold init (.ini0), and then configuring eeprom (.ini1)    
+
+2020 Aug 12: v0.25.0? Three pre-defined releases   https://github.com/neilh10/ms_releases   
+
+xxTu_EC.hex ~ A Stream Disconnect using Relative EC. Battery powered and serviced by bootnet access to microSD. Site config stored in EEPROM.   
+ \/---- Line Saved to TU_RC_test05a_2020-08-20.csv ----\/   
+2020-08-19 18:54:00,1,4.139,4.0735,-38    
 
 xxTU_test.hex ~ A simple MMW reliable delivery test program using XBEE WiFI S6. Sensors SampleNumber_UUID, Batt_UUID, Volt0_UUID, DIGI_RSSI_UUID. It generates a log of all POSTs, whether passed or not, and shows retrys. Format ms_cfg.ini    WiFi    
 
 xxTu_LT5.hex ~ A Stream depth monitor using redundant Insitu LT500 and Keller Acculevel sensors, reporting in over an XBEE LTE xb3m1. All config microSD:ms_cfg.ini   
-The sensors are; ITROLL_DEPTH_UUID, ITROLL_TEMP_UUID, KellerXxlevel_Height_UUID, KellerXxlevel_Temp_UUID, DIGI_RSSI_UUID, Batt_UUID, Volt0_UUID, SampleNumber_UUID
+The sensors are; ITROLL_DEPTH_UUID, ITROLL_TEMP_UUID, KellerXxlevel_Height_UUID, KellerXxlevel_Temp_UUID, DIGI_RSSI_UUID, Batt_UUID, Volt0_UUID, SampleNumber_UUID    
 
 
 an example ms_cfg.ini:    
