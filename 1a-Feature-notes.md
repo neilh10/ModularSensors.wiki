@@ -33,6 +33,8 @@ removed ST3100 (not part of KNH002rev7)
 
 2022 Feb 16  v0.32.2 [based on  Envirodiy (master)0.32.2 I think)    
 Wireless configurable - Digi LTE and S6 modules   
+Tested Mayfly 1.0a3. 
+Added ms_cfg.ini: SEND_QUE_SZ_NUM - limit the que size on uSD
 
 2021 Aug 31 v0.30.0    
 Digi WiFi S6 now working.    
