@@ -1,5 +1,5 @@
 # Modular Sensors Telemetry Target   
-1. Reliably Read sensors with a variety of industry interface protocols (RS485, SDI12, I2C, Analog..) using local solar power    
+1. Reliably Read sensors with a variety of industry interface protocols (RS485, I2C, Analog..) using local solar power (For SDI-12 I don't consider the base implementation very reliable).
 2. Field deployable resources should be configurable where possible from data file, mscfg.ini. 
 3. Reliably deliver the readings to a cloud location over a variety of telemetry protocols.          
 3a. The telemetry should emulate a "walking boot net" - that is needs to be as reliable as "walking up" to a sensor with stored readings (eg Insitu LT500 stream gauge) and taking the readings off that device.   
@@ -15,7 +15,7 @@ LiIon rechargeable battery of vary sizes starting at 2Ahr.
 
 
 ## Differences with ModularSensors
-Reliability is always a Computer Science and engineering challenge.    
+Reliability is always a challenge. Reliability comes from the way the subsystems are verified. Software reliability is the hardest metric to define, and usually comes from  managing significant change a) check the change performs as expected b) appropriate system regression test to determine no loss of reliaility. Hardware reliability comes from the way it is verified. There is a lot of project studies     
 As of this date, ModularSensors(master) and server are not tested for reliability, or defined in a manner that is easy for a system integration test characterization.    
 The extra features defined in the following release are available when the core Modular Sensors team has cycles to accept them. I'm happy to do a PR if the core team has resources to discuss and define features.  
 
