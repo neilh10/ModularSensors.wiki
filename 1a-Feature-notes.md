@@ -15,7 +15,7 @@ LiIon rechargeable battery of vary sizes starting at 2Ahr.
 
 
 ## Differences with ModularSensors
-Reliability is always a challenge. Reliability comes from the way the subsystems are verified. Software reliability is the hardest metric to define, and usually comes from  managing significant change a) check the change performs as expected b) appropriate system regression test to determine no loss of reliaility. Hardware reliability comes from the way it is verified. There is a lot of project studies     
+Reliability is always a challenge. Reliability comes from the way the subsystems are verified. Software reliability is the hardest metric to define, and usually comes from  managing significant change a) check the change performs as expected b) appropriate system regression test to determine no loss of reliaility. Hardware reliability comes from the right requirements and the way it is verified to those requirements.    
 As of this date, ModularSensors(master) and server are not tested for reliability, or defined in a manner that is easy for a system integration test characterization.    
 The extra features defined in the following release are available when the core Modular Sensors team has cycles to accept them. I'm happy to do a PR if the core team has resources to discuss and define features.  
 
