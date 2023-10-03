@@ -1,6 +1,6 @@
 # Modular Sensors Telemetry Target   
 1. Reliably Read sensors with a variety of industry interface protocols (RS485, I2C, Analog..) using local solar power (For SDI-12 I don't consider the base implementation very reliable).
-2. Field deployable resources should be configurable where possible from data file, mscfg.ini. 
+2. Field deployable resources should be configurable where possible from data file, ms_cfg.ini. 
 3. Reliably deliver the readings to a cloud location over a variety of telemetry protocols.          
 3a. The telemetry should emulate a "walking boot net" - that is needs to be as reliable as "walking up" to a sensor with stored readings (eg Insitu LT500 stream gauge) and taking the readings off that device.   
 
