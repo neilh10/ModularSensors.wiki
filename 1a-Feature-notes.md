@@ -15,23 +15,26 @@ LiIon rechargeable battery of vary sizes starting at 2Ahr.
 
 
 ## Differences with ModularSensors
-Reliability enhancements.
-Reliability is always a challenge for embedded systems. Its not a system that has a human monitoring it and is rebooted everyday.
-Reliability comes from the way the subsystems are verified. Software reliability is the hardest metric to define, and usually comes from  managing significant change a) check the change performs as expected b) appropriate system regression test to determine no loss of reliaility. Hardware reliability comes from the right requirements and the way it is verified to those requirements.    
-As of this date, ModularSensors(master) and server are not tested for reliability, or defined in a manner that is easy for a system integration test characterization.    
+Reliability enhancements.    
+Reliability is a challenge for embedded systems. Its not a system that has a human monitoring it and is rebooted everyday. Its a system that operates 24/7, and may occasionally if strange events, seamlessly reboot itself and continue operating.       
+Reliability comes from the way the subsystems are verified, and overall system - from sensor interface to cloud visualization - is soak tested.   
+Software reliability is the hardest metric to define, and usually comes from  managing significant change a) check the change performs as expected b) appropriate system regression test to determine no loss of reliaility.  
+Hardware reliability comes from the right requirements and the way it is verified to those requirements.    
+
+As of this date (2023Q4), ModularSensors(master) and cloud server are not to my knowledge tested for reliability, or defined in a manner that is easy for a system integration test characterization.    
 The extra features defined in the following release are available when the core Modular Sensors team has cycles to accept them. I'm happy to do a PR if the core team has resources to discuss and define features.  
 
 # Mayfly releases 
 See https://github.com/neilh10/ModularSensors/releases for details
 
-2023 Mar 14 v0.34.1-abc  Based on Envirodiy (master) 0.34.0   
-A release and series of bug fixes v0.34.1-abc-release1_230314 v0.34.1-aba-release1_221227    
+2023 Mar 14 v0.34.1-abe  Based on Envirodiy (master) 0.34.0   
+A release and series of bug fixes v0.34.1-abe    
 Retrieves LT500/RS485 and sends over Digi Modems to destination (tested with MonitorMyWatershed.org)    
 
 2022 Oct 26  v0.33.1-aac based on Envirodiy (master)0.33.0    
 Testing with Mayfly 1.1,  RS485/KNH002rev7 to LT500 at default of 19200 E1    
 New hardware   
-removed ST3100 (not part of KNH002rev7)    
+(checks for ST3100 and uses it if present - not part of KNH002rev7)    
 
 2022 Feb 16  v0.32.2 [based on  Envirodiy (master)0.32.2 I think)    
 Wireless configurable - Digi LTE and S6 modules   
