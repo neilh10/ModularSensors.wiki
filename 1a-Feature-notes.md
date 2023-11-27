@@ -4,7 +4,7 @@
 3. Reliably deliver the readings to a cloud location over a variety of telemetry protocols.          
 3a. The telemetry should emulate a "walking boot net" - that is needs to be as reliable as "walking up" to a sensor with stored readings (eg Insitu LT500 stream gauge) and taking the readings off that device.   
 
-4. Reliably Manage system resources gracefully. When there is a scarce resource manage the system to reliably when resources restored. Loss of solar is part of the environment, resources shall be prioritized to collect readings and deliver later if needed. For a loss of solar, such as an atmospheric storm this should be two weeks, and an objective is service loss of facility communications for two years.   
+4. Reliably Manage system resources gracefully. When there is a scarce resource, like solar (system power), manage the system reliably till when the resource is  restored. Loss of solar is part of the environment, resources shall be prioritized to collect readings and deliver later if needed. For a loss of solar, such as an atmospheric storm this should be two weeks, and an objective is service loss of facility communications for two years.   
 
 5. The System needs to be **testable** and able to **characterize** essential subsystem. Any delivery of readings failure, needs to be discoverable, and identify it to the server people if needed. I have logs off all the communication attempts. And I have flushed out errors on the server, and still they haven't answered about other losses  
 
