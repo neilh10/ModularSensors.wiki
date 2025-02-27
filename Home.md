@@ -1,4 +1,5 @@
-Welcome to my fork of the [ModularSensors](https://github.com/EnviroDIY/ModularSensors/wiki) repo! This fork adds features that I consider make field deployment of ModularSensors defined configurations more reliable.    
+A rugged fork of the [ModularSensors](https://github.com/EnviroDIY/ModularSensors/wiki) repo! 
+This fork adds reliability and ease of deployment to the standard "scientific" ModularSensors.    
 
 ModularSensors is a fantastic resource for scientists (and anybody else) who can write software and need to build specific configurations of environmental sensors.    
 
